@@ -1,0 +1,1393 @@
+- 2017-03-28: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2017-03-28: Achieved/Updated skill: **GitHub Products**
+- 2017-03-28: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2017-03-28: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2017-03-28: Achieved/Updated skill: **Introduction to GitHub Copilot**
+- 2017-03-28: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2017-03-28: Achieved/Updated skill: **GitHub Copilot Enterprise**
+- 2017-03-28: Achieved/Updated skill: **GitHub Products**
+- 2017-03-28: Achieved/Updated skill: **WooCommerce**
+- 2017-03-28: Achieved/Updated skill: **Lead IQ**
+- 2017-03-28: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2017-03-28: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-03-28: Achieved/Updated skill: **Anthropic logo**
+- 2017-03-28: Achieved/Updated skill: **Python Essentials 1**
+- 2017-03-28: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2017-03-28: Achieved/Updated skill: **Open to**
+- 2017-03-28: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2017-03-28: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2017-03-28: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2017-03-28: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2017-03-28: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2017-03-28: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-03-28: Achieved/Updated skill: **English (Native or Bilingual)**
+- 2017-03-28: Achieved/Updated skill: **Credential ID JppY728CcCvHh69Yj**
+- 2017-03-28: Achieved/Updated skill: **Get Started with GitHub Copilot**
+- 2017-03-28: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2017-03-28: Achieved/Updated skill: **Copilot for Python**
+- 2017-03-28: Achieved/Updated skill: **best practices**
+- 2017-03-28: Achieved/Updated skill: **templates, and custom PHP backends**
+- 2017-03-28: Achieved/Updated skill: **Issued Jul 2026**
+- 2017-03-28: Achieved/Updated skill: **Why clients choose to work with me**
+- 2017-03-28: Achieved/Updated skill: **Lead IQ**
+- 2017-03-28: Achieved/Updated skill: **best practices**
+- 2017-03-28: Achieved/Updated skill: **AI System Architecture**
+- 2017-03-28: Achieved/Updated skill: **March 2022 - April 2023 (1 year 2 months)**
+- 2017-03-28: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2017-03-28: Achieved/Updated skill: **WordPress logo**
+- 2017-03-28: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-03-28: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-03-28: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-03-28: Achieved/Updated skill: **systems**
+- 2017-03-28: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2017-03-28: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2017-03-30: Achieved/Updated skill: **AI System Architecture**
+- 2017-03-30: Achieved/Updated skill: **HubSpot Academy**
+- 2017-03-30: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2017-03-30: Achieved/Updated skill: **Azure Compute & Networking Services**
+- 2017-03-30: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-03-30: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2017-03-30: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2017-03-30: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2017-03-30: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-03-30: Achieved/Updated skill: **December 2018 - March 2022 (3 years 4 months)**
+- 2017-03-30: Achieved/Updated skill: **Forage logo**
+- 2017-03-30: Achieved/Updated skill: **Credential ID JppY728CcCvHh69Yj**
+- 2017-03-30: Achieved/Updated skill: **GitHub Projects**
+- 2017-03-30: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2017-03-30: Achieved/Updated skill: **Skills: UI/UX TOOLS, REACT DEVELOPMENT, +3 skills**
+- 2017-03-30: Achieved/Updated skill: **GitHub Administration**
+- 2017-03-30: Achieved/Updated skill: **Copilot for JavaScript**
+- 2017-03-30: Achieved/Updated skill: **Open to**
+- 2017-03-30: Achieved/Updated skill: **GitHub Copilot Enterprise**
+- 2017-03-30: Achieved/Updated skill: **30–40%**
+- 2017-03-30: Achieved/Updated skill: **Lodhran, Punjab, Pakistan**
+- 2017-03-30: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2017-03-30: Achieved/Updated skill: **Claude: Introduction to agent skills**
+- 2017-03-30: Achieved/Updated skill: **Copilot Spaces**
+- 2017-03-30: Achieved/Updated skill: **HubSpot API**
+- 2017-03-30: Achieved/Updated skill: **improve conversion rates.**
+- 2017-03-30: Achieved/Updated skill: **Forage logo**
+- 2017-03-30: Achieved/Updated skill: **Prompt Engineering with GitHub Copilot**
+- 2017-03-30: Achieved/Updated skill: **Credential ID ki9h4elxz5**
+- 2017-03-30: Achieved/Updated skill: **Claude: Introduction to agent skills**
+- 2017-03-30: Achieved/Updated skill: **Digital Marketing Certified**
+- 2017-03-30: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2017-03-30: Achieved/Updated skill: **Wordpress Developer**
+- 2017-03-30: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2017-03-30: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2017-03-30: Achieved/Updated skill: **Anthropic – Claude Platform 101**
+- 2017-03-30: Achieved/Updated skill: **Job Simulation**
+- 2017-03-30: Achieved/Updated skill: **systems for agencies, startups, and international clients.**
+- 2017-03-30: Achieved/Updated skill: **GitHub Codespaces**
+- 2017-03-30: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2017-03-30: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-03-30: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-03-30: Achieved/Updated skill: **Job Simulation**
+- 2017-03-30: Achieved/Updated skill: **Skills: Generative AI,  AI Ethics, +5 skills**
+- 2017-03-30: Achieved/Updated skill: **Certifications**
+- 2017-04-12: Achieved/Updated skill: **Thumbnail for Advanced WordPress Developer**
+- 2017-04-12: Achieved/Updated skill: **AI System Architecture**
+- 2017-04-12: Achieved/Updated skill: **December 2018 - March 2022 (3 years 4 months)**
+- 2017-04-12: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-04-12: Achieved/Updated skill: **Amazon Web Services (AWS) logo**
+- 2017-04-12: Achieved/Updated skill: **IBM logo**
+- 2017-04-12: Achieved/Updated skill: **HubSpot Academy – Integrating With HubSpot I: Foundations**
+- 2017-04-12: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2017-04-12: Achieved/Updated skill: **WooCommerce**
+- 2017-04-12: Achieved/Updated skill: **GitHub Projects**
+- 2017-04-12: Achieved/Updated skill: **Applied AI Foundations**
+- 2017-04-12: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2017-04-12: Achieved/Updated skill: **Skyscanner - Software Engineering**
+- 2017-04-12: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2017-04-12: Achieved/Updated skill: **Describe Cost Management in Azure**
+- 2017-04-12: Achieved/Updated skill: **OpenAI – Agents and Workflows**
+- 2017-04-12: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2017-04-12: Achieved/Updated skill: **Migrate Repository to GitHub**
+- 2017-04-12: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2017-04-12: Achieved/Updated skill: **Cisco logo**
+- 2017-04-12: Achieved/Updated skill: **Introduction to Git**
+- 2017-04-12: Achieved/Updated skill: **GitHub Administration**
+- 2017-04-12: Achieved/Updated skill: **Manage & Deploy Azure Resources**
+- 2017-04-12: Achieved/Updated skill: **Copilot for JavaScript**
+- 2017-04-12: Achieved/Updated skill: **Skills: Agentic AI Development, Generative AI, +5 skills**
+- 2017-04-12: Achieved/Updated skill: **Forage logo**
+- 2017-04-12: Achieved/Updated skill: **Frontend Developer**
+- 2017-04-12: Achieved/Updated skill: **Postal code: 59320**
+- 2017-04-12: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2017-04-12: Achieved/Updated skill: **Anthropic – Introduction to Model Context Protocol**
+- 2017-04-12: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2017-04-12: Achieved/Updated skill: **Get Started with GitHub Copilot**
+- 2017-04-12: Achieved/Updated skill: **Claude Code**
+- 2017-04-12: Achieved/Updated skill: **Issued Jul 2026**
+- 2017-04-12: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2017-04-12: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-04-12: Achieved/Updated skill: **Credential ID ki9h4elxz5**
+- 2017-04-12: Achieved/Updated skill: **The Islamia University of Bahawalpur**
+- 2017-04-12: Achieved/Updated skill: **Master's degree, Computer Engineering · (2015 - 2019)**
+- 2017-04-12: Achieved/Updated skill: **Describe Cloud Service Types**
+- 2017-04-12: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2017-04-12: Achieved/Updated skill: **Migrate Repository to GitHub**
+- 2017-04-12: Achieved/Updated skill: **MCP Server**
+- 2017-04-12: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-04-23: Achieved/Updated skill: **HubSpot Academy logo**
+- 2017-04-23: Achieved/Updated skill: **Skills: Model Context Protocol (MCP), AI Integration**
+- 2017-04-23: Achieved/Updated skill: **GitHub Copilot Enterprise**
+- 2017-04-23: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-04-23: Achieved/Updated skill: **Maintain a Secure Repository**
+- 2017-04-23: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2017-04-23: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2017-04-23: Achieved/Updated skill: **Introduction to Vibe Coding**
+- 2017-04-23: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2017-04-23: Achieved/Updated skill: **GitHub Administration**
+- 2017-04-23: Achieved/Updated skill: **English (Native or Bilingual)**
+- 2017-04-23: Achieved/Updated skill: **and follow-ups**
+- 2017-04-23: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2017-04-23: Achieved/Updated skill: **Skills: UI/UX TOOLS, REACT DEVELOPMENT, +3 skills**
+- 2017-04-23: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-04-23: Achieved/Updated skill: **Skills: Agentic AI Development, Generative AI, +5 skills**
+- 2017-04-23: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2017-04-23: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-04-23: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2017-04-23: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2017-04-23: Achieved/Updated skill: **Skills: Computer Networking, Data Analysis, +6 skills**
+- 2017-04-23: Achieved/Updated skill: **Forage logo**
+- 2017-04-23: Achieved/Updated skill: **Foundations Certified**
+- 2017-04-23: Achieved/Updated skill: **Prompt Engineering with GitHub Copilot**
+- 2017-04-23: Achieved/Updated skill: **Develop Unit Tests with Copilot**
+- 2017-04-23: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-04-23: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-04-23: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2017-04-23: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2017-04-23: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2017-04-23: Achieved/Updated skill: **Anthropic logo**
+- 2017-04-23: Achieved/Updated skill: **Lead IQ**
+- 2017-04-23: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2017-04-23: Achieved/Updated skill: **Azure Identity, Access & Security**
+- 2017-04-23: Achieved/Updated skill: **Azure Architecture Components**
+- 2017-04-23: Achieved/Updated skill: **Azure Networking Services**
+- 2017-04-23: Achieved/Updated skill: **Top Skills**
+- 2017-04-23: Achieved/Updated skill: **Anthropic**
+- 2017-04-24: Achieved/Updated skill: **Certifications**
+- 2017-04-24: Achieved/Updated skill: **What I specialize in:**
+- 2017-04-24: Achieved/Updated skill: **Copilot Spaces**
+- 2017-04-24: Achieved/Updated skill: **GoHighLevel automation and funnel projects**
+- 2017-04-24: Achieved/Updated skill: **Certificate of completion: Claude Platform 101**
+- 2017-04-24: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2017-04-24: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2017-04-24: Achieved/Updated skill: **Anthropic logo**
+- 2017-04-24: Achieved/Updated skill: **Credential ID ki9h4elxz5**
+- 2017-04-24: Achieved/Updated skill: **practices**
+- 2017-04-24: Achieved/Updated skill: **Skyscanner - Software Engineering Job Simulation**
+- 2017-04-24: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2017-04-24: Achieved/Updated skill: **Configure Code Scanning**
+- 2017-04-24: Achieved/Updated skill: **Lead IQ**
+- 2017-04-24: Achieved/Updated skill: **HubSpot Academy**
+- 2017-04-24: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-04-24: Achieved/Updated skill: **Deloitte Technology**
+- 2017-04-24: Achieved/Updated skill: **best practices**
+- 2017-04-24: Achieved/Updated skill: **Deloitte Technology**
+- 2017-04-24: Achieved/Updated skill: **Frontend Development**
+- 2017-04-24: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2017-04-24: Achieved/Updated skill: **WordPress**
+- 2017-04-24: Achieved/Updated skill: **systems for agencies, startups, and international clients.**
+- 2017-04-24: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-04-24: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2017-04-24: Achieved/Updated skill: **Skills: UI/UX TOOLS, REACT DEVELOPMENT, +3 skills**
+- 2017-04-24: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-04-24: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2017-04-24: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2017-04-24: Achieved/Updated skill: **Introduction to GitHub**
+- 2017-04-24: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2017-04-24: Achieved/Updated skill: **Cisco logo**
+- 2017-04-24: Achieved/Updated skill: **Certifications**
+- 2017-04-24: Achieved/Updated skill: **OpenAI**
+- 2017-04-24: Achieved/Updated skill: **Applied AI Foundations**
+- 2017-04-24: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Platform 101**
+- 2017-04-24: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2017-04-24: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-04-24: Achieved/Updated skill: **Thumbnail for Deloitte Data Analytics**
+- 2017-04-24: Achieved/Updated skill: **OpenAI logo**
+- 2017-04-24: Achieved/Updated skill: **best practices**
+- 2017-04-24: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2017-04-24: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-05-08: Achieved/Updated skill: **Amazon Web Services (AWS)**
+- 2017-05-08: Achieved/Updated skill: **Open to**
+- 2017-05-08: Achieved/Updated skill: **Introduction to GitHub**
+- 2017-05-08: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2017-05-08: Achieved/Updated skill: **Claude Code in Action**
+- 2017-05-08: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-05-08: Achieved/Updated skill: **Page 1 of 4**
+- 2017-05-08: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2017-05-08: Achieved/Updated skill: **Introduction to GitHub Copilot**
+- 2017-05-08: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-05-08: Achieved/Updated skill: **Deloitte Technology**
+- 2017-05-08: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2017-05-08: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2017-05-08: Achieved/Updated skill: **WordPress logo**
+- 2017-05-08: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-05-08: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2017-05-08: Achieved/Updated skill: **practices**
+- 2017-05-08: Achieved/Updated skill: **Azure Identity, Access & Security**
+- 2017-05-08: Achieved/Updated skill: **Thumbnail for HubSpot Digital Marketing Certification**
+- 2017-05-08: Achieved/Updated skill: **Page 2 of 4**
+- 2017-05-08: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2017-05-08: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2017-05-08: Achieved/Updated skill: **HubSpot API**
+- 2017-05-08: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-05-08: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2017-05-08: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-05-08: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2017-05-08: Achieved/Updated skill: **JavaScript, Bootstrap, and Tailwind CSS**
+- 2017-05-08: Achieved/Updated skill: **Manage & Deploy Azure Resources**
+- 2017-05-08: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2017-05-08: Achieved/Updated skill: **Job Simulation**
+- 2017-05-09: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-05-09: Achieved/Updated skill: **JPMorganChase - Software Engineering Job Simulation**
+- 2017-05-09: Achieved/Updated skill: **Anthropic – Introduction to Agent Skills**
+- 2017-05-09: Achieved/Updated skill: **improve conversion rates.**
+- 2017-05-09: Achieved/Updated skill: **Azure Identity, Access & Security**
+- 2017-05-09: Achieved/Updated skill: **JPMorganChase - Software Engineering Job Simulation**
+- 2017-05-09: Achieved/Updated skill: **Azure Identity, Access & Security**
+- 2017-05-09: Achieved/Updated skill: **Skyscanner - Software Engineering Job Simulation**
+- 2017-05-09: Achieved/Updated skill: **Certificate of completion: Claude Platform 101**
+- 2017-05-09: Achieved/Updated skill: **Forage logo**
+- 2017-05-09: Achieved/Updated skill: **Forage logo**
+- 2017-05-09: Achieved/Updated skill: **Certifications**
+- 2017-05-09: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2017-05-09: Achieved/Updated skill: **Get Started with GitHub Copilot**
+- 2017-05-09: Achieved/Updated skill: **WooCommerce**
+- 2017-05-09: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2017-05-09: Achieved/Updated skill: **consistently delivers 30-40% faster load times.**
+- 2017-05-09: Achieved/Updated skill: **OpenAI – Agents and Workflows**
+- 2017-05-09: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2017-05-09: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2017-05-09: Achieved/Updated skill: **Issued Jul 2026**
+- 2017-05-09: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2017-05-09: Achieved/Updated skill: **Credential ID wq9oehfkcwvv**
+- 2017-05-09: Achieved/Updated skill: **used in live production**
+- 2017-05-09: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2017-05-09: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2017-05-13: Achieved/Updated skill: **Deloitte Technology**
+- 2017-05-13: Achieved/Updated skill: **Credential ID m9FzmzSsm9rkyEaaG**
+- 2017-05-13: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2017-05-13: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-05-13: Achieved/Updated skill: **Deloitte Technology**
+- 2017-05-13: Achieved/Updated skill: **JavaScript, Bootstrap, and Tailwind CSS**
+- 2017-05-13: Achieved/Updated skill: **The Islamia University of Bahawalpur**
+- 2017-05-13: Achieved/Updated skill: **WooCommerce**
+- 2017-05-13: Achieved/Updated skill: **Wordpress Developer**
+- 2017-05-13: Achieved/Updated skill: **Azure Storage Services**
+- 2017-05-13: Achieved/Updated skill: **best practices**
+- 2017-05-13: Achieved/Updated skill: **Top Skills**
+- 2017-05-13: Achieved/Updated skill: **Wordpress Developer**
+- 2017-05-13: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2017-05-13: Achieved/Updated skill: **GitHub Administration**
+- 2017-05-13: Achieved/Updated skill: **What I specialize in:**
+- 2017-05-13: Achieved/Updated skill: **Introduction to Model Context Protocol**
+- 2017-05-13: Achieved/Updated skill: **Azure Storage Services**
+- 2017-05-13: Achieved/Updated skill: **Why clients choose to work with me**
+- 2017-05-13: Achieved/Updated skill: **WordPress logo**
+- 2017-05-13: Achieved/Updated skill: **improve conversion rates.**
+- 2017-05-13: Achieved/Updated skill: **Manage & Deploy Azure Resources**
+- 2017-05-13: Achieved/Updated skill: **and follow-ups**
+- 2017-05-13: Achieved/Updated skill: **March 2022 - April 2023 (1 year 2 months)**
+- 2017-05-13: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2017-05-13: Achieved/Updated skill: **templates, and custom PHP backends**
+- 2017-05-13: Achieved/Updated skill: **Credential ID 9cthp6x5**
+- 2017-05-13: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2017-05-13: Achieved/Updated skill: **and Vue.js**
+- 2017-05-13: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2017-05-13: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2017-05-13: Achieved/Updated skill: **Cisco logo**
+- 2017-05-13: Achieved/Updated skill: **Copilot Spaces**
+- 2017-05-28: Achieved/Updated skill: **Migrate Repository to GitHub**
+- 2017-05-28: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-05-28: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2017-05-28: Achieved/Updated skill: **Develop Unit Tests with Copilot**
+- 2017-05-28: Achieved/Updated skill: **Credential ID 4g2t6bwyf9a8**
+- 2017-05-28: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2017-05-28: Achieved/Updated skill: **Manage Pull Requests**
+- 2017-05-28: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2017-05-28: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2017-05-28: Achieved/Updated skill: **Azure Compute & Networking Services**
+- 2017-05-28: Achieved/Updated skill: **IBM logo**
+- 2017-05-28: Achieved/Updated skill: **systems**
+- 2017-05-28: Achieved/Updated skill: **HubSpot Academy – Integrating With HubSpot I: Foundations**
+- 2017-05-28: Achieved/Updated skill: **Frontend Development**
+- 2017-05-28: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2017-05-28: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2017-05-28: Achieved/Updated skill: **Credential ID 9cthp6x5**
+- 2017-05-28: Achieved/Updated skill: **Copilot Spaces**
+- 2017-05-28: Achieved/Updated skill: **templates, and custom PHP backends**
+- 2017-05-28: Achieved/Updated skill: **Thumbnail for Deloitte Data Analytics**
+- 2017-05-28: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-05-28: Achieved/Updated skill: **Digital Marketing Certified**
+- 2017-05-28: Achieved/Updated skill: **Lead IQ**
+- 2017-05-28: Achieved/Updated skill: **Foundations Certified**
+- 2017-05-28: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-05-28: Achieved/Updated skill: **Frontend Development**
+- 2017-05-28: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2017-05-28: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2017-05-28: Achieved/Updated skill: **Agents and Workflows**
+- 2017-05-28: Achieved/Updated skill: **responsive web pages**
+- 2017-05-28: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2017-05-28: Achieved/Updated skill: **Page 2 of 4**
+- 2017-05-28: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2017-05-28: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2017-05-28: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2017-05-28: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2017-05-28: Achieved/Updated skill: **Develop Code Features with Copilot**
+- 2017-05-28: Achieved/Updated skill: **HubSpot Academy – Integrating With HubSpot I: Foundations**
+- 2017-06-04: Achieved/Updated skill: **and Vue.js**
+- 2017-06-04: Achieved/Updated skill: **Forage logo**
+- 2017-06-04: Achieved/Updated skill: **Skills: AI Agents, Agentic AI Development, +2 skills**
+- 2017-06-04: Achieved/Updated skill: **Deloitte Australia - Technology  Job Simulation**
+- 2017-06-04: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-06-04: Achieved/Updated skill: **Describe Cloud Compute**
+- 2017-06-04: Achieved/Updated skill: **Skills: UI/UX TOOLS, REACT DEVELOPMENT, +3 skills**
+- 2017-06-04: Achieved/Updated skill: **improve conversion rates.**
+- 2017-06-04: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2017-06-04: Achieved/Updated skill: **Introduction to Git**
+- 2017-06-04: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2017-06-04: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2017-06-04: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-06-04: Achieved/Updated skill: **Azure Compute & Networking Services**
+- 2017-06-04: Achieved/Updated skill: **Thumbnail for Advanced WordPress Developer**
+- 2017-06-04: Achieved/Updated skill: **GoHighLevel**
+- 2017-06-04: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2017-06-04: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2017-06-04: Achieved/Updated skill: **Issued Jul 2026**
+- 2017-06-04: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-06-04: Achieved/Updated skill: **Top Skills**
+- 2017-06-04: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2017-06-04: Achieved/Updated skill: **Deloitte Australia - Data Analytics Job Simulation**
+- 2017-06-04: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2017-06-04: Achieved/Updated skill: **Thumbnail for Advanced WordPress Developer**
+- 2017-06-04: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2017-06-04: Achieved/Updated skill: **Claude Code in Action**
+- 2017-06-04: Achieved/Updated skill: **Anthropic logo**
+- 2017-06-04: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2017-06-04: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2017-06-04: Achieved/Updated skill: **(LinkedIn)**
+- 2017-06-04: Achieved/Updated skill: **Claude Code**
+- 2017-06-04: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2017-06-04: Achieved/Updated skill: **Open to**
+- 2017-06-10: Achieved/Updated skill: **Iterate Marketing**
+- 2017-06-10: Achieved/Updated skill: **WordPress Developer**
+- 2017-06-10: Achieved/Updated skill: **Anthropic – Claude Code in Action**
+- 2017-06-10: Achieved/Updated skill: **WordPress Development**
+- 2017-06-10: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-06-10: Achieved/Updated skill: **30–40%**
+- 2017-06-10: Achieved/Updated skill: **Foundations Certified**
+- 2017-06-10: Achieved/Updated skill: **Credential ID wq9oehfkcwvv**
+- 2017-06-10: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2017-06-10: Achieved/Updated skill: **Languages**
+- 2017-06-10: Achieved/Updated skill: **Credential ID 4g2t6bwyf9a8**
+- 2017-06-10: Achieved/Updated skill: **and follow-ups**
+- 2017-06-10: Achieved/Updated skill: **Maintain a Secure Repository**
+- 2017-06-10: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2017-06-10: Achieved/Updated skill: **Skills: Generative AI,  AI Ethics, +5 skills**
+- 2017-06-10: Achieved/Updated skill: **WooCommerce**
+- 2017-06-10: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2017-06-10: Achieved/Updated skill: **Wordpress Developer**
+- 2017-06-10: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-06-10: Achieved/Updated skill: **Why clients choose to work with me**
+- 2017-06-10: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2017-06-10: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2017-06-10: Achieved/Updated skill: **Azure Architecture Components**
+- 2017-06-10: Achieved/Updated skill: **GoHighLevel**
+- 2017-06-10: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-06-10: Achieved/Updated skill: **Credential ID 9cthp6x5**
+- 2017-06-10: Achieved/Updated skill: **OpenAI**
+- 2017-06-10: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-06-10: Achieved/Updated skill: **Manage Pull Requests**
+- 2017-06-10: Achieved/Updated skill: **Anthropic – Introduction to Agent Skills**
+- 2017-06-10: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2017-06-10: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-06-10: Achieved/Updated skill: **Thumbnail for OpenAI – Applied AI Foundations**
+- 2017-06-24: Achieved/Updated skill: **WordPress Developer**
+- 2017-06-24: Achieved/Updated skill: **GitHub Products**
+- 2017-06-24: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2017-06-24: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-06-24: Achieved/Updated skill: **Integrating With HubSpot I:**
+- 2017-06-24: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2017-06-24: Achieved/Updated skill: **30–40%**
+- 2017-06-24: Achieved/Updated skill: **Introduction to Model Context Protocol**
+- 2017-06-24: Achieved/Updated skill: **Credential ID 9cthp6x5**
+- 2017-06-24: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2017-06-24: Achieved/Updated skill: **Postal code: 59320**
+- 2017-06-24: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2017-06-24: Achieved/Updated skill: **Page 2 of 4**
+- 2017-06-24: Achieved/Updated skill: **GitHub Copilot Code Agent**
+- 2017-06-24: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2017-06-24: Achieved/Updated skill: **Claude Code**
+- 2017-06-24: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2017-06-24: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-06-24: Achieved/Updated skill: **Deloitte Technology**
+- 2017-06-24: Achieved/Updated skill: **consistently delivers 30-40% faster load times.**
+- 2017-06-24: Achieved/Updated skill: **Azure Architecture Components**
+- 2017-06-24: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2017-06-24: Achieved/Updated skill: **Digital Marketing Certified**
+- 2017-06-24: Achieved/Updated skill: **Develop Unit Tests with Copilot**
+- 2017-06-24: Achieved/Updated skill: **WooCommerce**
+- 2017-06-24: Achieved/Updated skill: **Certifications**
+- 2017-06-24: Achieved/Updated skill: **GitHub Copilot Code Agent**
+- 2017-06-24: Achieved/Updated skill: **Copilot for Python**
+- 2017-06-24: Achieved/Updated skill: **hiring needs. I typically respond within 24 hours.**
+- 2017-06-24: Achieved/Updated skill: **Forage**
+- 2017-06-24: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2017-06-24: Achieved/Updated skill: **Master's degree, Computer Engineering · (2015 - 2019)**
+- 2017-06-24: Achieved/Updated skill: **Digital Marketing Certified**
+- 2017-06-24: Achieved/Updated skill: **Copilot Spaces**
+- 2017-06-24: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2017-06-24: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2017-06-24: Achieved/Updated skill: **Frontend Development**
+- 2017-06-24: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2017-06-24: Achieved/Updated skill: **Anthropic – Introduction to Model Context Protocol**
+- 2017-06-24: Achieved/Updated skill: **Responsible AI with GitHub Copilot**
+- 2017-06-24: Achieved/Updated skill: **Deloitte Technology**
+- 2017-06-24: Achieved/Updated skill: **Deloitte Technology**
+- 2017-06-24: Achieved/Updated skill: **Credential ID 9cthp6x5**
+- 2017-06-24: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2017-06-24: Achieved/Updated skill: **Manage Pull Requests**
+- 2017-07-01: Achieved/Updated skill: **Anthropic – Introduction to Agent Skills**
+- 2017-07-01: Achieved/Updated skill: **Copilot for Python**
+- 2017-07-01: Achieved/Updated skill: **Describe Cloud Compute**
+- 2017-07-01: Achieved/Updated skill: **Skyscanner - Software Engineering Job Simulation**
+- 2017-07-01: Achieved/Updated skill: **Describe Cloud Service Types**
+- 2017-07-01: Achieved/Updated skill: **MCP Server**
+- 2017-07-01: Achieved/Updated skill: **Skills: UI/UX TOOLS, REACT DEVELOPMENT, +3 skills**
+- 2017-07-01: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2017-07-01: Achieved/Updated skill: **Skills: Computer Networking, Data Analysis, +6 skills**
+- 2017-07-01: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2017-07-01: Achieved/Updated skill: **What I specialize in:**
+- 2017-07-01: Achieved/Updated skill: **Introduction to Git**
+- 2017-07-01: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2017-07-01: Achieved/Updated skill: **(LinkedIn)**
+- 2017-07-01: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2017-07-01: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2017-07-01: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2017-07-01: Achieved/Updated skill: **JavaScript, Bootstrap, and Tailwind CSS**
+- 2017-07-01: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2017-07-01: Achieved/Updated skill: **Page 1 of 4**
+- 2017-07-01: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2017-07-01: Achieved/Updated skill: **Credential ID wq9oehfkcwvv**
+- 2017-07-01: Achieved/Updated skill: **Introduction to Git**
+- 2017-07-01: Achieved/Updated skill: **Frontend Development**
+- 2017-07-01: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2017-07-01: Achieved/Updated skill: **WordPress Development**
+- 2017-07-01: Achieved/Updated skill: **Azure Storage Services**
+- 2017-07-01: Achieved/Updated skill: **Azure Networking Services**
+- 2017-07-01: Achieved/Updated skill: **HubSpot Academy – Integrating With HubSpot I: Foundations**
+- 2017-07-01: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2017-07-01: Achieved/Updated skill: **Credential ID wq9oehfkcwvv**
+- 2017-07-01: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2017-07-01: Achieved/Updated skill: **Anthropic – Introduction to Agent Skills**
+- 2017-07-01: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-07-08: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2017-07-08: Achieved/Updated skill: **Foundations Certified**
+- 2017-07-08: Achieved/Updated skill: **Credential ID JppY728CcCvHh69Yj**
+- 2017-07-08: Achieved/Updated skill: **Prompt Engineering with GitHub Copilot**
+- 2017-07-08: Achieved/Updated skill: **Skyscanner - Software Engineering**
+- 2017-07-08: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2017-07-08: Achieved/Updated skill: **Frontend Developer**
+- 2017-07-08: Achieved/Updated skill: **used in live production**
+- 2017-07-08: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-07-08: Achieved/Updated skill: **Integrating With HubSpot I:**
+- 2017-07-08: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-07-08: Achieved/Updated skill: **Credential ID 9cthp6x5**
+- 2017-07-08: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2017-07-08: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2017-07-08: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2017-07-08: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-07-08: Achieved/Updated skill: **Forage**
+- 2017-07-08: Achieved/Updated skill: **Skyscanner - Software Engineering Job Simulation**
+- 2017-07-08: Achieved/Updated skill: **Deloitte Australia - Data Analytics Job Simulation**
+- 2017-07-08: Achieved/Updated skill: **Skills: AI Agents, Agentic AI Development, +2 skills**
+- 2017-07-08: Achieved/Updated skill: **Claude Code in Action**
+- 2017-07-08: Achieved/Updated skill: **30–40%**
+- 2017-07-08: Achieved/Updated skill: **practices**
+- 2017-07-08: Achieved/Updated skill: **Frontend Developer**
+- 2017-07-08: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2017-07-28: Achieved/Updated skill: **Frontend Developer**
+- 2017-07-28: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-07-28: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2017-07-28: Achieved/Updated skill: **Developer Use Cases for Copilot**
+- 2017-07-28: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-07-28: Achieved/Updated skill: **Skills: HubSpot API, HubSpot, +1 skill**
+- 2017-07-28: Achieved/Updated skill: **Anthropic logo**
+- 2017-07-28: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2017-07-28: Achieved/Updated skill: **Amazon Web Services (AWS) logo**
+- 2017-07-28: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2017-07-28: Achieved/Updated skill: **Manage & Deploy Azure Resources**
+- 2017-07-28: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2017-07-28: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2017-07-28: Achieved/Updated skill: **Claude Code**
+- 2017-07-28: Achieved/Updated skill: **Thumbnail for HubSpot Digital Marketing Certification**
+- 2017-07-28: Achieved/Updated skill: **December 2018 - March 2022 (3 years 4 months)**
+- 2017-07-28: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-07-28: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2017-07-28: Achieved/Updated skill: **30–40%**
+- 2017-07-28: Achieved/Updated skill: **Master's degree, Computer Engineering · (2015 - 2019)**
+- 2017-07-28: Achieved/Updated skill: **Applied AI Foundations**
+- 2017-07-28: Achieved/Updated skill: **templates, and custom PHP backends**
+- 2017-07-28: Achieved/Updated skill: **What I specialize in:**
+- 2017-07-28: Achieved/Updated skill: **Serving clients in the US, Canada, Europe, and worldwide.**
+- 2017-07-28: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-07-28: Achieved/Updated skill: **Anthropic – Claude Platform 101**
+- 2017-07-28: Achieved/Updated skill: **Wordpress Developer**
+- 2017-07-28: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-07-28: Achieved/Updated skill: **and follow-ups**
+- 2017-07-28: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2017-07-28: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2017-07-29: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2017-07-29: Achieved/Updated skill: **modern devices**
+- 2017-07-29: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2017-07-29: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2017-07-29: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-07-29: Achieved/Updated skill: **Develop Code Features with Copilot**
+- 2017-07-29: Achieved/Updated skill: **Python Essentials 1 – Cisco Networking Academy**
+- 2017-07-29: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-07-29: Achieved/Updated skill: **best practices**
+- 2017-07-29: Achieved/Updated skill: **Cisco logo**
+- 2017-07-29: Achieved/Updated skill: **Azure Identity, Access & Security**
+- 2017-07-29: Achieved/Updated skill: **Top Skills**
+- 2017-07-29: Achieved/Updated skill: **IBM logo**
+- 2017-07-29: Achieved/Updated skill: **WordPress**
+- 2017-07-29: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2017-07-29: Achieved/Updated skill: **WordPress logo**
+- 2017-07-29: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2017-07-29: Achieved/Updated skill: **HubSpot API**
+- 2017-07-29: Achieved/Updated skill: **Credential ID m9FzmzSsm9rkyEaaG**
+- 2017-07-29: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2017-07-29: Achieved/Updated skill: **Anthropic – Introduction to Model Context Protocol**
+- 2017-07-29: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2017-07-29: Achieved/Updated skill: **Foundations Certified**
+- 2017-07-29: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2017-07-29: Achieved/Updated skill: **practices**
+- 2017-08-05: Achieved/Updated skill: **Copilot for Python**
+- 2017-08-05: Achieved/Updated skill: **Thumbnail for Deloitte Cyber**
+- 2017-08-05: Achieved/Updated skill: **30–40%**
+- 2017-08-05: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2017-08-05: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-08-05: Achieved/Updated skill: **Azure Storage Services**
+- 2017-08-05: Achieved/Updated skill: **modern devices**
+- 2017-08-05: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2017-08-05: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2017-08-05: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2017-08-05: Achieved/Updated skill: **Integrating With HubSpot I:**
+- 2017-08-05: Achieved/Updated skill: **improve conversion rates.**
+- 2017-08-05: Achieved/Updated skill: **(LinkedIn)**
+- 2017-08-05: Achieved/Updated skill: **MCP Server**
+- 2017-08-05: Achieved/Updated skill: **GitHub Codespaces**
+- 2017-08-05: Achieved/Updated skill: **Skills: AI Agents, Agentic AI Development, +2 skills**
+- 2017-08-05: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-08-05: Achieved/Updated skill: **Cisco logo**
+- 2017-08-05: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2017-08-05: Achieved/Updated skill: **best practices**
+- 2017-08-05: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-08-05: Achieved/Updated skill: **I've built 200+ websites with proven 30-40% performance**
+- 2017-08-05: Achieved/Updated skill: **Thumbnail for OpenAI – Agents and Workflows**
+- 2017-08-05: Achieved/Updated skill: **Open to**
+- 2017-08-05: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2017-08-05: Achieved/Updated skill: **Certificate of completion: Claude Platform 101**
+- 2017-08-05: Achieved/Updated skill: **Anthropic logo**
+- 2017-08-05: Achieved/Updated skill: **Deloitte Australia - Data Analytics Job Simulation**
+- 2017-08-05: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-08-05: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2017-08-05: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2017-08-05: Achieved/Updated skill: **Skyscanner - Software Engineering Job Simulation**
+- 2017-08-05: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2017-08-05: Achieved/Updated skill: **Manage Pull Requests**
+- 2017-08-05: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2017-08-05: Achieved/Updated skill: **Introduction to Model Context Protocol**
+- 2017-08-05: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2017-08-12: Achieved/Updated skill: **Introduction to Vibe Coding**
+- 2017-08-12: Achieved/Updated skill: **GitHub Products**
+- 2017-08-12: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2017-08-12: Achieved/Updated skill: **Lodhran, Punjab, Pakistan**
+- 2017-08-12: Achieved/Updated skill: **Describe Cloud Service Types**
+- 2017-08-12: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2017-08-12: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2017-08-12: Achieved/Updated skill: **GitHub Projects**
+- 2017-08-12: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-08-12: Achieved/Updated skill: **Azure Networking Services**
+- 2017-08-12: Achieved/Updated skill: **Credential ID 4g2t6bwyf9a8**
+- 2017-08-12: Achieved/Updated skill: **Introduction to Vibe Coding**
+- 2017-08-12: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2017-08-12: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2017-08-12: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2017-08-12: Achieved/Updated skill: **systems**
+- 2017-08-12: Achieved/Updated skill: **Deloitte Cyber**
+- 2017-08-12: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2017-08-12: Achieved/Updated skill: **WooCommerce**
+- 2017-08-12: Achieved/Updated skill: **GitHub Administration**
+- 2017-08-12: Achieved/Updated skill: **Copilot for JavaScript**
+- 2017-08-12: Achieved/Updated skill: **WordPress Development**
+- 2017-08-12: Achieved/Updated skill: **WordPress**
+- 2017-08-12: Achieved/Updated skill: **systems for agencies, startups, and international clients.**
+- 2017-08-12: Achieved/Updated skill: **Anthropic logo**
+- 2017-08-12: Achieved/Updated skill: **HubSpot API**
+- 2017-08-12: Achieved/Updated skill: **Page 1 of 4**
+- 2017-09-03: Achieved/Updated skill: **Page 2 of 4**
+- 2017-09-03: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2017-09-03: Achieved/Updated skill: **Skills: Model Context Protocol (MCP), AI Integration**
+- 2017-09-03: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2017-09-03: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2017-09-03: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-09-03: Achieved/Updated skill: **practices**
+- 2017-09-03: Achieved/Updated skill: **Claude: Introduction to agent skills**
+- 2017-09-03: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2017-09-03: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2017-09-03: Achieved/Updated skill: **OpenAI**
+- 2017-09-03: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2017-09-03: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2017-09-03: Achieved/Updated skill: **GitHub Copilot Enterprise**
+- 2017-09-03: Achieved/Updated skill: **March 2022 - April 2023 (1 year 2 months)**
+- 2017-09-03: Achieved/Updated skill: **I've built 200+ websites with proven 30-40% performance**
+- 2017-09-03: Achieved/Updated skill: **HubSpot Academy – Integrating With HubSpot I: Foundations**
+- 2017-09-03: Achieved/Updated skill: **GitHub Administration**
+- 2017-09-03: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2017-09-03: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2017-09-03: Achieved/Updated skill: **Thumbnail for OpenAI – Applied AI Foundations**
+- 2017-09-03: Achieved/Updated skill: **and Vue.js**
+- 2017-09-03: Achieved/Updated skill: **WooCommerce**
+- 2017-09-03: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2017-09-03: Achieved/Updated skill: **Develop Unit Tests with Copilot**
+- 2017-09-03: Achieved/Updated skill: **Thumbnail for Deloitte Data Analytics**
+- 2017-09-03: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2017-09-03: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2017-09-03: Achieved/Updated skill: **Copilot for Python**
+- 2017-09-03: Achieved/Updated skill: **Introduction to Vibe Coding**
+- 2017-09-03: Achieved/Updated skill: **consistently delivers 30-40% faster load times.**
+- 2017-09-03: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2017-09-03: Achieved/Updated skill: **best practices**
+- 2017-09-03: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-03: Achieved/Updated skill: **Amazon Web Services (AWS)**
+- 2017-09-03: Achieved/Updated skill: **improve conversion rates.**
+- 2017-09-03: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-03: Achieved/Updated skill: **Python Essentials 1 – Cisco Networking Academy**
+- 2017-09-03: Achieved/Updated skill: **Skills: AI Agents, Agentic AI Development, +2 skills**
+- 2017-09-03: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-09-03: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-09-03: Achieved/Updated skill: **Introduction to Vibe Coding**
+- 2017-09-03: Achieved/Updated skill: **WordPress Developer**
+- 2017-09-03: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-09-03: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2017-09-09: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-09-09: Achieved/Updated skill: **improve conversion rates.**
+- 2017-09-09: Achieved/Updated skill: **responsive web pages**
+- 2017-09-09: Achieved/Updated skill: **Developer Use Cases for Copilot**
+- 2017-09-09: Achieved/Updated skill: **Amazon Web Services (AWS) logo**
+- 2017-09-09: Achieved/Updated skill: **Agents and Workflows**
+- 2017-09-09: Achieved/Updated skill: **30–40%**
+- 2017-09-09: Achieved/Updated skill: **Master's degree, Computer Engineering · (2015 - 2019)**
+- 2017-09-09: Achieved/Updated skill: **Lodhran, Punjab, Pakistan**
+- 2017-09-09: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2017-09-09: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2017-09-09: Achieved/Updated skill: **Skills: Computer Networking, Data Analysis, +6 skills**
+- 2017-09-09: Achieved/Updated skill: **IBM logo**
+- 2017-09-09: Achieved/Updated skill: **(LinkedIn)**
+- 2017-09-09: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2017-09-09: Achieved/Updated skill: **Foundations Certified**
+- 2017-09-09: Achieved/Updated skill: **Foundations Certified**
+- 2017-09-09: Achieved/Updated skill: **landing pages**
+- 2017-09-09: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-09-09: Achieved/Updated skill: **Anthropic – Introduction to Agent Skills**
+- 2017-09-09: Achieved/Updated skill: **Lodhran, Punjab, Pakistan**
+- 2017-09-09: Achieved/Updated skill: **Thumbnail for Deloitte Cyber**
+- 2017-09-09: Achieved/Updated skill: **Configure Code Scanning**
+- 2017-09-09: Achieved/Updated skill: **Get Started with GitHub Copilot**
+- 2017-09-09: Achieved/Updated skill: **HubSpot Academy**
+- 2017-09-09: Achieved/Updated skill: **Credential ID m9FzmzSsm9rkyEaaG**
+- 2017-09-09: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2017-09-09: Achieved/Updated skill: **Credential ID 4g2t6bwyf9a8**
+- 2017-09-09: Achieved/Updated skill: **Develop Code Features with Copilot**
+- 2017-09-09: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-09-09: Achieved/Updated skill: **Skyscanner - Software Engineering**
+- 2017-09-09: Achieved/Updated skill: **HubSpot API**
+- 2017-09-09: Achieved/Updated skill: **GoHighLevel**
+- 2017-09-09: Achieved/Updated skill: **Copilot for JavaScript**
+- 2017-09-09: Achieved/Updated skill: **March 2022 - April 2023 (1 year 2 months)**
+- 2017-09-09: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2017-09-09: Achieved/Updated skill: **OpenAI logo**
+- 2017-09-09: Achieved/Updated skill: **landing pages**
+- 2017-09-09: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2017-09-09: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2017-09-09: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2017-09-09: Achieved/Updated skill: **MCP Server**
+- 2017-09-09: Achieved/Updated skill: **AI System Architecture**
+- 2017-09-09: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2017-09-16: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2017-09-16: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2017-09-16: Achieved/Updated skill: **What I specialize in:**
+- 2017-09-16: Achieved/Updated skill: **Why clients choose to work with me**
+- 2017-09-16: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2017-09-16: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2017-09-16: Achieved/Updated skill: **I've built 200+ websites with proven 30-40% performance**
+- 2017-09-16: Achieved/Updated skill: **Migrate Repository to GitHub**
+- 2017-09-16: Achieved/Updated skill: **Claude: Introduction to agent skills**
+- 2017-09-16: Achieved/Updated skill: **Skills: Computer Networking, Data Analysis, +6 skills**
+- 2017-09-16: Achieved/Updated skill: **Iterate Marketing**
+- 2017-09-16: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2017-09-16: Achieved/Updated skill: **Thumbnail for Deloitte Data Analytics**
+- 2017-09-16: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2017-09-16: Achieved/Updated skill: **Develop Code Features with Copilot**
+- 2017-09-16: Achieved/Updated skill: **Get Started with GitHub Copilot**
+- 2017-09-16: Achieved/Updated skill: **improve conversion rates.**
+- 2017-09-16: Achieved/Updated skill: **Forage logo**
+- 2017-09-16: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-09-16: Achieved/Updated skill: **used in live production**
+- 2017-09-16: Achieved/Updated skill: **hiring needs. I typically respond within 24 hours.**
+- 2017-09-16: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2017-09-16: Achieved/Updated skill: **Skills: Model Context Protocol (MCP), AI Integration**
+- 2017-09-16: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2017-09-16: Achieved/Updated skill: **Azure Compute & Networking Services**
+- 2017-09-16: Achieved/Updated skill: **HubSpot Academy logo**
+- 2017-09-16: Achieved/Updated skill: **Forage logo**
+- 2017-09-16: Achieved/Updated skill: **Prompt Engineering with GitHub Copilot**
+- 2017-09-16: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2017-09-16: Achieved/Updated skill: **Top Skills**
+- 2017-09-16: Achieved/Updated skill: **GitHub Projects**
+- 2017-09-16: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2017-09-16: Achieved/Updated skill: **December 2018 - March 2022 (3 years 4 months)**
+- 2017-09-16: Achieved/Updated skill: **What I specialize in:**
+- 2017-09-16: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2017-09-16: Achieved/Updated skill: **Azure Architecture Components**
+- 2017-09-16: Achieved/Updated skill: **AI System Architecture**
+- 2017-09-16: Achieved/Updated skill: **Page 2 of 4**
+- 2017-09-16: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Platform 101**
+- 2017-09-16: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-16: Achieved/Updated skill: **Describe Cost Management in Azure**
+- 2017-09-16: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2017-09-16: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2017-09-16: Achieved/Updated skill: **and Vue.js**
+- 2017-09-17: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2017-09-17: Achieved/Updated skill: **Frontend Developer**
+- 2017-09-17: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2017-09-17: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2017-09-17: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2017-09-17: Achieved/Updated skill: **JPMorganChase - Software Engineering Job Simulation**
+- 2017-09-17: Achieved/Updated skill: **GitHub Copilot Agent Mode**
+- 2017-09-17: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2017-09-17: Achieved/Updated skill: **Python Essentials 1**
+- 2017-09-17: Achieved/Updated skill: **Describe Cost Management in Azure**
+- 2017-09-17: Achieved/Updated skill: **Describe Cloud Compute**
+- 2017-09-17: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-17: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2017-09-17: Achieved/Updated skill: **AI System Architecture**
+- 2017-09-17: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-09-17: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-17: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-17: Achieved/Updated skill: **Issued Jul 2023**
+- 2017-09-17: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2017-09-17: Achieved/Updated skill: **Thumbnail for OpenAI – Applied AI Foundations**
+- 2017-09-17: Achieved/Updated skill: **IBM logo**
+- 2017-09-17: Achieved/Updated skill: **systems**
+- 2017-09-17: Achieved/Updated skill: **WordPress Developer**
+- 2017-09-17: Achieved/Updated skill: **Amazon Web Services (AWS)**
+- 2017-09-17: Achieved/Updated skill: **Integrating With HubSpot I:**
+- 2017-09-17: Achieved/Updated skill: **Page 2 of 4**
+- 2017-09-17: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-09-17: Achieved/Updated skill: **WordPress**
+- 2017-09-17: Achieved/Updated skill: **Master's degree, Computer Engineering · (2015 - 2019)**
+- 2017-09-17: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-09-17: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2017-09-17: Achieved/Updated skill: **Skills: AI Agents, Agentic AI Development, +2 skills**
+- 2017-09-17: Achieved/Updated skill: **30–40%**
+- 2017-09-17: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2017-09-17: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2017-09-17: Achieved/Updated skill: **Azure Networking Services**
+- 2017-09-17: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-09-17: Achieved/Updated skill: **OpenAI**
+- 2017-09-17: Achieved/Updated skill: **Copilot for Python**
+- 2017-09-17: Achieved/Updated skill: **Copilot for JavaScript**
+- 2017-09-17: Achieved/Updated skill: **Skills: HubSpot API, HubSpot, +1 skill**
+- 2017-09-25: Achieved/Updated skill: **Certifications**
+- 2017-09-25: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2017-09-25: Achieved/Updated skill: **Anthropic – Introduction to Agent Skills**
+- 2017-09-25: Achieved/Updated skill: **Manage Pull Requests**
+- 2017-09-25: Achieved/Updated skill: **WordPress**
+- 2017-09-25: Achieved/Updated skill: **Describe Cost Management in Azure**
+- 2017-09-25: Achieved/Updated skill: **GitHub Copilot Enterprise**
+- 2017-09-25: Achieved/Updated skill: **Cisco logo**
+- 2017-09-25: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-09-25: Achieved/Updated skill: **Copilot Spaces**
+- 2017-09-25: Achieved/Updated skill: **Forage logo**
+- 2017-09-25: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2017-09-25: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2017-09-25: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2017-09-25: Achieved/Updated skill: **GoHighLevel**
+- 2017-09-25: Achieved/Updated skill: **Skills: HubSpot API, HubSpot, +1 skill**
+- 2017-09-25: Achieved/Updated skill: **Introduction to Vibe Coding**
+- 2017-09-25: Achieved/Updated skill: **Azure Architecture Components**
+- 2017-09-25: Achieved/Updated skill: **Skills: Model Context Protocol (MCP), AI Integration**
+- 2017-09-25: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2017-09-25: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2017-09-25: Achieved/Updated skill: **Skyscanner - Software Engineering**
+- 2017-09-25: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2017-09-25: Achieved/Updated skill: **Top Skills**
+- 2017-09-25: Achieved/Updated skill: **Develop Unit Tests with Copilot**
+- 2017-09-25: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2017-09-25: Achieved/Updated skill: **Skills: UI/UX TOOLS, REACT DEVELOPMENT, +3 skills**
+- 2017-09-25: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2017-09-25: Achieved/Updated skill: **and Vue.js**
+- 2017-09-25: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2017-09-25: Achieved/Updated skill: **best practices**
+- 2017-09-25: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2017-09-25: Achieved/Updated skill: **English (Native or Bilingual)**
+- 2017-09-25: Achieved/Updated skill: **Anthropic logo**
+- 2017-09-25: Achieved/Updated skill: **Copilot for Python**
+- 2017-09-26: Achieved/Updated skill: **Describe Cloud Service Types**
+- 2017-09-26: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2017-09-26: Achieved/Updated skill: **I've built 200+ websites with proven 30-40% performance**
+- 2017-09-26: Achieved/Updated skill: **Copilot for Python**
+- 2017-09-26: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2017-09-26: Achieved/Updated skill: **Azure Networking Services**
+- 2017-09-26: Achieved/Updated skill: **What I specialize in:**
+- 2017-09-26: Achieved/Updated skill: **Why clients choose to work with me**
+- 2017-09-26: Achieved/Updated skill: **GitHub Copilot Enterprise**
+- 2017-09-26: Achieved/Updated skill: **JPMorganChase - Software Engineering Job Simulation**
+- 2017-09-26: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2017-09-26: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2017-09-26: Achieved/Updated skill: **WordPress logo**
+- 2017-09-26: Achieved/Updated skill: **Applied AI Foundations**
+- 2017-09-26: Achieved/Updated skill: **Cisco logo**
+- 2017-09-26: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-26: Achieved/Updated skill: **improve conversion rates.**
+- 2017-09-26: Achieved/Updated skill: **Introduction to GitHub**
+- 2017-09-26: Achieved/Updated skill: **Deloitte Technology**
+- 2017-09-26: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2017-09-26: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2017-09-26: Achieved/Updated skill: **IBM logo**
+- 2017-09-26: Achieved/Updated skill: **Why clients choose to work with me**
+- 2017-09-26: Achieved/Updated skill: **Describe Cloud Compute**
+- 2017-09-26: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2018-04-09: Achieved/Updated skill: **Skills: Agentic AI Development, Generative AI, +5 skills**
+- 2018-04-09: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2018-04-09: Achieved/Updated skill: **hiring needs. I typically respond within 24 hours.**
+- 2018-04-09: Achieved/Updated skill: **Skills: Computer Networking, Data Analysis, +6 skills**
+- 2018-04-09: Achieved/Updated skill: **Skills: HubSpot API, HubSpot, +1 skill**
+- 2018-04-09: Achieved/Updated skill: **Why clients choose to work with me**
+- 2018-04-09: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2018-04-09: Achieved/Updated skill: **Forage logo**
+- 2018-04-09: Achieved/Updated skill: **Deloitte Cyber**
+- 2018-04-09: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2018-04-09: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2018-04-09: Achieved/Updated skill: **used in live production**
+- 2018-04-09: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2018-04-09: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2018-04-09: Achieved/Updated skill: **OpenAI logo**
+- 2018-04-09: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2018-04-09: Achieved/Updated skill: **templates, and custom PHP backends**
+- 2018-04-09: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2018-04-09: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2018-04-09: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Platform 101**
+- 2018-04-09: Achieved/Updated skill: **March 2022 - April 2023 (1 year 2 months)**
+- 2018-04-09: Achieved/Updated skill: **Issued Jun 2026**
+- 2018-04-09: Achieved/Updated skill: **Azure Networking Services**
+- 2018-04-09: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2018-04-09: Achieved/Updated skill: **Iterate Marketing**
+- 2018-04-09: Achieved/Updated skill: **systems**
+- 2018-04-09: Achieved/Updated skill: **Foundations Certified**
+- 2018-04-09: Achieved/Updated skill: **IBM logo**
+- 2018-04-09: Achieved/Updated skill: **Copilot for JavaScript**
+- 2018-04-09: Achieved/Updated skill: **GitHub Projects**
+- 2018-04-09: Achieved/Updated skill: **Thumbnail for Deloitte Data Analytics**
+- 2018-04-09: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2018-04-09: Achieved/Updated skill: **international clients who don't settle for average.**
+- 2018-04-09: Achieved/Updated skill: **Cisco logo**
+- 2018-04-09: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2018-04-09: Achieved/Updated skill: **Copilot for JavaScript**
+- 2018-04-09: Achieved/Updated skill: **GitHub Products**
+- 2018-04-09: Achieved/Updated skill: **Deloitte Australia - Technology  Job Simulation**
+- 2018-04-11: Achieved/Updated skill: **Introduction to GitHub**
+- 2018-04-11: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2018-04-11: Achieved/Updated skill: **Agents and Workflows**
+- 2018-04-11: Achieved/Updated skill: **WordPress**
+- 2018-04-11: Achieved/Updated skill: **Manage Pull Requests**
+- 2018-04-11: Achieved/Updated skill: **best practices**
+- 2018-04-11: Achieved/Updated skill: **Postal code: 59320**
+- 2018-04-11: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2018-04-11: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2018-04-11: Achieved/Updated skill: **Develop Code Features with Copilot**
+- 2018-04-11: Achieved/Updated skill: **Maintain a Secure Repository**
+- 2018-04-11: Achieved/Updated skill: **HubSpot Academy logo**
+- 2018-04-11: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2018-04-11: Achieved/Updated skill: **Why clients choose to work with me**
+- 2018-04-11: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2018-04-11: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2018-04-11: Achieved/Updated skill: **HubSpot Academy logo**
+- 2018-04-11: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2018-04-11: Achieved/Updated skill: **WordPress logo**
+- 2018-04-11: Achieved/Updated skill: **Copilot for Python**
+- 2018-04-11: Achieved/Updated skill: **Page 1 of 4**
+- 2018-04-11: Achieved/Updated skill: **Introduction to Vibe Coding**
+- 2018-04-11: Achieved/Updated skill: **Deloitte Technology**
+- 2018-04-11: Achieved/Updated skill: **and Vue.js**
+- 2018-04-11: Achieved/Updated skill: **AI System Architecture**
+- 2018-04-11: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2018-04-11: Achieved/Updated skill: **Credential ID 4g2t6bwyf9a8**
+- 2018-04-11: Achieved/Updated skill: **Anthropic – Claude Platform 101**
+- 2018-04-11: Achieved/Updated skill: **practices**
+- 2018-04-11: Achieved/Updated skill: **GitHub Codespaces**
+- 2018-04-11: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2018-04-13: Achieved/Updated skill: **Master's degree, Computer Engineering · (2015 - 2019)**
+- 2018-04-13: Achieved/Updated skill: **Claude: Introduction to agent skills**
+- 2018-04-13: Achieved/Updated skill: **Tailwind CSS and Bootstrap.**
+- 2018-04-13: Achieved/Updated skill: **Languages**
+- 2018-04-13: Achieved/Updated skill: **WordPress Developer**
+- 2018-04-13: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2018-04-13: Achieved/Updated skill: **Job Simulation**
+- 2018-04-13: Achieved/Updated skill: **30–40%**
+- 2018-04-13: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2018-04-13: Achieved/Updated skill: **Issued Jun 2026**
+- 2018-04-13: Achieved/Updated skill: **Manage Pull Requests**
+- 2018-04-13: Achieved/Updated skill: **Credential ID wq9oehfkcwvv**
+- 2018-04-13: Achieved/Updated skill: **GitHub Projects**
+- 2018-04-13: Achieved/Updated skill: **Credential ID JppY728CcCvHh69Yj**
+- 2018-04-13: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2018-04-13: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2018-04-13: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2018-04-13: Achieved/Updated skill: **WordPress Development**
+- 2018-04-13: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2018-04-13: Achieved/Updated skill: **Thumbnail for OpenAI – Applied AI Foundations**
+- 2018-04-13: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2018-04-13: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2018-04-13: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2018-04-13: Achieved/Updated skill: **HubSpot API**
+- 2018-04-13: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2018-04-13: Achieved/Updated skill: **GoHighLevel**
+- 2018-04-13: Achieved/Updated skill: **OpenAI**
+- 2018-04-13: Achieved/Updated skill: **Prompt Engineering with GitHub Copilot**
+- 2018-04-13: Achieved/Updated skill: **What I specialize in:**
+- 2018-04-13: Achieved/Updated skill: **and follow-ups**
+- 2018-04-13: Achieved/Updated skill: **Credential ID wq9oehfkcwvv**
+- 2018-04-13: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2018-04-13: Achieved/Updated skill: **Thumbnail for AWS Cloud Practitioner Essentials**
+- 2018-04-13: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2018-04-13: Achieved/Updated skill: **Serving clients in the US, Canada, Europe, and worldwide.**
+- 2018-04-13: Achieved/Updated skill: **English (Native or Bilingual)**
+- 2018-04-13: Achieved/Updated skill: **Credential ID 4g2t6bwyf9a8**
+- 2018-04-13: Achieved/Updated skill: **WooCommerce**
+- 2018-04-13: Achieved/Updated skill: **Manage Pull Requests**
+- 2018-04-14: Achieved/Updated skill: **Azure Compute & Networking Services**
+- 2018-04-14: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2018-04-14: Achieved/Updated skill: **Copilot Spaces**
+- 2018-04-14: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2018-04-14: Achieved/Updated skill: **HubSpot Academy**
+- 2018-04-14: Achieved/Updated skill: **Azure Identity, Access & Security**
+- 2018-04-14: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2018-04-14: Achieved/Updated skill: **modern devices**
+- 2018-04-14: Achieved/Updated skill: **Digital Marketing Certified**
+- 2018-04-14: Achieved/Updated skill: **international clients who don't settle for average.**
+- 2018-04-14: Achieved/Updated skill: **Skills: HubSpot API, HubSpot, +1 skill**
+- 2018-04-14: Achieved/Updated skill: **Digital Marketing Certified**
+- 2018-04-14: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2018-04-14: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2018-04-14: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2018-04-14: Achieved/Updated skill: **Skyscanner - Software Engineering**
+- 2018-04-14: Achieved/Updated skill: **best practices**
+- 2018-04-14: Achieved/Updated skill: **Long-term partnerships with startups and SaaS teams**
+- 2018-04-14: Achieved/Updated skill: **Languages**
+- 2018-04-14: Achieved/Updated skill: **Page 2 of 4**
+- 2018-04-14: Achieved/Updated skill: **Integrating With HubSpot I:**
+- 2018-04-14: Achieved/Updated skill: **Open to**
+- 2018-04-14: Achieved/Updated skill: **Skyscanner - Software Engineering Job Simulation**
+- 2018-04-14: Achieved/Updated skill: **WordPress Development**
+- 2018-04-14: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2018-04-14: Achieved/Updated skill: **Agents and Workflows**
+- 2018-04-14: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2018-04-14: Achieved/Updated skill: **OpenAI logo**
+- 2018-04-14: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2018-04-14: Achieved/Updated skill: **Azure Storage Services**
+- 2018-04-14: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2018-04-14: Achieved/Updated skill: **IBM logo**
+- 2018-04-14: Achieved/Updated skill: **improve conversion rates.**
+- 2018-04-14: Achieved/Updated skill: **Why clients choose to work with me**
+- 2018-04-14: Achieved/Updated skill: **Deloitte Australia - Data Analytics Job Simulation**
+- 2018-04-14: Achieved/Updated skill: **and Vue.js**
+- 2018-04-14: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2018-04-14: Achieved/Updated skill: **consistently delivers 30-40% faster load times.**
+- 2018-05-02: Achieved/Updated skill: **Advanced GitHub Copilot**
+- 2018-05-02: Achieved/Updated skill: **Python Essentials 1**
+- 2018-05-02: Achieved/Updated skill: **WordPress Development**
+- 2018-05-02: Achieved/Updated skill: **WordPress Developer**
+- 2018-05-02: Achieved/Updated skill: **Copilot Spaces**
+- 2018-05-02: Achieved/Updated skill: **responsive web pages**
+- 2018-05-02: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2018-05-02: Achieved/Updated skill: **Islamabad, Islāmābād, Pakistan**
+- 2018-05-02: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2018-05-02: Achieved/Updated skill: **Maintain a Secure Repository**
+- 2018-05-02: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2018-05-02: Achieved/Updated skill: **GitHub Codespaces**
+- 2018-05-02: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2018-05-02: Achieved/Updated skill: **Long-term partnerships with startups and SaaS teams**
+- 2018-05-02: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2018-05-02: Achieved/Updated skill: **Describe Cost Management in Azure**
+- 2018-05-02: Achieved/Updated skill: **Python Essentials 1**
+- 2018-05-02: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2018-05-02: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2018-05-02: Achieved/Updated skill: **Certifications**
+- 2018-05-02: Achieved/Updated skill: **Develop Unit Tests with Copilot**
+- 2018-05-02: Achieved/Updated skill: **Claude Code in Action**
+- 2018-05-02: Achieved/Updated skill: **AI System Architecture**
+- 2018-05-02: Achieved/Updated skill: **Anthropic – Claude Code in Action**
+- 2018-05-02: Achieved/Updated skill: **March 2022 - April 2023 (1 year 2 months)**
+- 2018-05-02: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2018-05-02: Achieved/Updated skill: **Get Started with GitHub Copilot**
+- 2018-05-02: Achieved/Updated skill: **Skills: AI Agents, Agentic AI Development, +2 skills**
+- 2018-05-02: Achieved/Updated skill: **OpenAI – Agents and Workflows**
+- 2018-05-02: Achieved/Updated skill: **Deloitte Technology**
+- 2018-05-02: Achieved/Updated skill: **Thumbnail for Deloitte Data Analytics**
+- 2018-05-02: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2018-05-07: Achieved/Updated skill: **Credential ID ki9h4elxz5**
+- 2018-05-07: Achieved/Updated skill: **Skills: Generative AI,  AI Ethics, +5 skills**
+- 2018-05-07: Achieved/Updated skill: **Forage**
+- 2018-05-07: Achieved/Updated skill: **Claude Code in Action**
+- 2018-05-07: Achieved/Updated skill: **Issued Jul 2026**
+- 2018-05-07: Achieved/Updated skill: **Migrate Repository to GitHub**
+- 2018-05-07: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2018-05-07: Achieved/Updated skill: **Page 2 of 4**
+- 2018-05-07: Achieved/Updated skill: **Thumbnail for Deloitte Cyber**
+- 2018-05-07: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2018-05-07: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2018-05-07: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2018-05-07: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2018-05-07: Achieved/Updated skill: **Top Skills**
+- 2018-05-07: Achieved/Updated skill: **Python Essentials 1 – Cisco Networking Academy**
+- 2018-05-07: Achieved/Updated skill: **Describe Cloud Compute**
+- 2018-05-07: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2018-05-07: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2018-05-07: Achieved/Updated skill: **WordPress Developer**
+- 2018-05-07: Achieved/Updated skill: **systems for agencies, startups, and international clients.**
+- 2018-05-07: Achieved/Updated skill: **used in live production**
+- 2018-05-07: Achieved/Updated skill: **Forage**
+- 2018-05-07: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2018-05-07: Achieved/Updated skill: **Python Essentials 1**
+- 2018-05-07: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2018-05-07: Achieved/Updated skill: **Deloitte Australia - Data Analytics Job Simulation**
+- 2018-05-07: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2018-05-07: Achieved/Updated skill: **GoHighLevel**
+- 2018-05-07: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2018-05-07: Achieved/Updated skill: **Skyscanner - Software Engineering**
+- 2018-05-07: Achieved/Updated skill: **30–40%**
+- 2018-05-07: Achieved/Updated skill: **Amazon Web Services (AWS) logo**
+- 2018-05-07: Achieved/Updated skill: **GitHub Copilot Code Agent**
+- 2018-05-07: Achieved/Updated skill: **The Islamia University of Bahawalpur**
+- 2018-05-07: Achieved/Updated skill: **Digital Marketing Certified**
+- 2018-05-07: Achieved/Updated skill: **HubSpot API**
+- 2018-05-07: Achieved/Updated skill: **GitHub Administration**
+- 2018-05-07: Achieved/Updated skill: **Iterate Marketing**
+- 2018-05-07: Achieved/Updated skill: **Top Skills**
+- 2018-05-07: Achieved/Updated skill: **Lead IQ**
+- 2018-05-07: Achieved/Updated skill: **Manage Pull Requests**
+- 2018-05-07: Achieved/Updated skill: **templates, and custom PHP backends**
+- 2018-05-07: Achieved/Updated skill: **systems**
+- 2018-05-09: Achieved/Updated skill: **Azure Networking Services**
+- 2018-05-09: Achieved/Updated skill: **Issued Jul 2026**
+- 2018-05-09: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2018-05-09: Achieved/Updated skill: **Applied AI Foundations**
+- 2018-05-09: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2018-05-09: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2018-05-09: Achieved/Updated skill: **IBM AI Fundamentals: Foundations for Understanding AI**
+- 2018-05-09: Achieved/Updated skill: **Thumbnail for Skyscanner Software Engineering**
+- 2018-05-09: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2018-05-09: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2018-05-09: Achieved/Updated skill: **Job Simulation**
+- 2018-05-09: Achieved/Updated skill: **landing pages**
+- 2018-05-09: Achieved/Updated skill: **Credential ID ki9h4elxz5**
+- 2018-05-09: Achieved/Updated skill: **Serving clients in the US, Canada, Europe, and worldwide.**
+- 2018-05-09: Achieved/Updated skill: **Page 2 of 4**
+- 2018-05-09: Achieved/Updated skill: **Deloitte Cyber**
+- 2018-05-09: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2018-05-09: Achieved/Updated skill: **Credential ID 4g2t6bwyf9a8**
+- 2018-05-09: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2018-05-09: Achieved/Updated skill: **Azure Governance & Compliance**
+- 2018-05-09: Achieved/Updated skill: **Wordpress Developer**
+- 2018-05-09: Achieved/Updated skill: **December 2018 - March 2022 (3 years 4 months)**
+- 2018-05-09: Achieved/Updated skill: **Claude Code**
+- 2018-05-09: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2018-05-09: Achieved/Updated skill: **Credential ID 9cthp6x5**
+- 2018-05-10: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2018-05-10: Achieved/Updated skill: **Lead IQ**
+- 2018-05-10: Achieved/Updated skill: **Postal code: 59320**
+- 2018-05-10: Achieved/Updated skill: **Agents and Workflows**
+- 2018-05-10: Achieved/Updated skill: **Azure Architecture Components**
+- 2018-05-10: Achieved/Updated skill: **Generate Documentation with Copilot**
+- 2018-05-10: Achieved/Updated skill: **Thumbnail for OpenAI – Agents and Workflows**
+- 2018-05-10: Achieved/Updated skill: **Azure Compute & Networking Services**
+- 2018-05-10: Achieved/Updated skill: **Skills: Generative AI,  AI Ethics, +5 skills**
+- 2018-05-10: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2018-05-10: Achieved/Updated skill: **Serving clients in the US, Canada, Europe, and worldwide.**
+- 2018-05-10: Achieved/Updated skill: **Credential ID ki9h4elxz5**
+- 2018-05-10: Achieved/Updated skill: **WordPress logo**
+- 2018-05-10: Achieved/Updated skill: **Cisco logo**
+- 2018-05-10: Achieved/Updated skill: **Lead IQ**
+- 2018-05-10: Achieved/Updated skill: **(LinkedIn)**
+- 2018-05-10: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2018-05-10: Achieved/Updated skill: **Lead IQ**
+- 2018-05-10: Achieved/Updated skill: **Credential ID JppY728CcCvHh69Yj**
+- 2018-05-10: Achieved/Updated skill: **HubSpot Academy**
+- 2018-05-10: Achieved/Updated skill: **Implement Code Improvements with Copilot**
+- 2018-05-10: Achieved/Updated skill: **Anthropic logo**
+- 2018-05-10: Achieved/Updated skill: **OpenAI**
+- 2018-05-10: Achieved/Updated skill: **Postal code: 59320**
+- 2018-05-10: Achieved/Updated skill: **Credential ID KrX9a6PSaqubgnARr**
+- 2018-05-10: Achieved/Updated skill: **Integrating With HubSpot I: Foundations Certified**
+- 2018-05-20: Achieved/Updated skill: **Maintain a Secure Repository**
+- 2018-05-20: Achieved/Updated skill: **Frontend Development**
+- 2018-05-20: Achieved/Updated skill: **GitHub Copilot Management & Customization**
+- 2018-05-20: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2018-05-20: Achieved/Updated skill: **Frontend Developer**
+- 2018-05-20: Achieved/Updated skill: **GitHub Administration**
+- 2018-05-20: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2018-05-20: Achieved/Updated skill: **WordPress logo**
+- 2018-05-20: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2018-05-20: Achieved/Updated skill: **Developer Use Cases for Copilot**
+- 2018-05-20: Achieved/Updated skill: **modern devices**
+- 2018-05-20: Achieved/Updated skill: **Thumbnail for AWS Cloud Practitioner Essentials**
+- 2018-05-20: Achieved/Updated skill: **Frontend Developer**
+- 2018-05-20: Achieved/Updated skill: **What I specialize in:**
+- 2018-05-20: Achieved/Updated skill: **GitHub Copilot Enterprise**
+- 2018-05-20: Achieved/Updated skill: **systems**
+- 2018-05-20: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2018-05-20: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2018-05-20: Achieved/Updated skill: **Certifications**
+- 2018-05-20: Achieved/Updated skill: **Credential ID mwkeqooa7o**
+- 2018-05-20: Achieved/Updated skill: **December 2018 - March 2022 (3 years 4 months)**
+- 2018-05-20: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2018-05-20: Achieved/Updated skill: **Maintain a Secure Repository**
+- 2018-05-20: Achieved/Updated skill: **Islamabad, Islāmābād, Pakistan**
+- 2018-05-20: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2018-05-20: Achieved/Updated skill: **AI System Architecture**
+- 2018-05-20: Achieved/Updated skill: **Deloitte Australia - Technology  Job Simulation**
+- 2018-05-20: Achieved/Updated skill: **best practices**
+- 2018-05-20: Achieved/Updated skill: **Forage**
+- 2018-05-20: Achieved/Updated skill: **Credential ID JppY728CcCvHh69Yj**
+- 2018-05-20: Achieved/Updated skill: **Forage**
+- 2018-05-20: Achieved/Updated skill: **Issued Jul 2023**
+- 2018-05-20: Achieved/Updated skill: **GoHighLevel automation and funnel projects**
+- 2018-05-20: Achieved/Updated skill: **Advanced WordPress Developer**
+- 2018-05-20: Achieved/Updated skill: **Anthropic – Claude Platform 101**
+- 2018-05-20: Achieved/Updated skill: **I've built 200+ websites with proven 30-40% performance**
+- 2018-05-20: Achieved/Updated skill: **What I specialize in:**
+- 2018-05-27: Achieved/Updated skill: **Forage logo**
+- 2018-05-27: Achieved/Updated skill: **Amazon Web Services (AWS)**
+- 2018-05-27: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2018-05-27: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2018-05-27: Achieved/Updated skill: **Lodhran, Punjab, Pakistan**
+- 2018-05-27: Achieved/Updated skill: **GitHub Products**
+- 2018-05-27: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2018-05-27: Achieved/Updated skill: **Copilot for Python**
+- 2018-05-27: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2018-05-27: Achieved/Updated skill: **Skills: AI Agents, Agentic AI Development, +2 skills**
+- 2018-05-27: Achieved/Updated skill: **consistently delivers 30-40% faster load times.**
+- 2018-05-27: Achieved/Updated skill: **landing pages**
+- 2018-05-27: Achieved/Updated skill: **Skills: Agentic AI Development, Generative AI, +5 skills**
+- 2018-05-27: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2018-05-27: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2018-05-27: Achieved/Updated skill: **Develop Unit Tests with Copilot**
+- 2018-05-27: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2018-05-27: Achieved/Updated skill: **Skills: Model Context Protocol (MCP), AI Integration**
+- 2018-05-27: Achieved/Updated skill: **GitHub Codespaces**
+- 2018-05-27: Achieved/Updated skill: **Serving clients in the US, Canada, Europe, and worldwide.**
+- 2018-05-27: Achieved/Updated skill: **international clients who don't settle for average.**
+- 2018-05-27: Achieved/Updated skill: **Skills: HubSpot API, HubSpot, +1 skill**
+- 2018-05-27: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2018-05-27: Achieved/Updated skill: **Credential ID 8D79F3AVR7**
+- 2018-05-27: Achieved/Updated skill: **AI System Architecture**
+- 2018-05-27: Achieved/Updated skill: **OpenAI – Agents and Workflows**
+- 2018-05-27: Achieved/Updated skill: **Page 2 of 4**
+- 2018-05-27: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2018-05-27: Achieved/Updated skill: **and Vue.js**
+- 2018-05-27: Achieved/Updated skill: **Wordpress Developer**
+- 2018-05-27: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2018-05-27: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2018-05-27: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2018-05-27: Achieved/Updated skill: **practices**
+- 2018-05-27: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2018-06-04: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2018-06-04: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2018-06-04: Achieved/Updated skill: **Wordpress Developer**
+- 2018-06-04: Achieved/Updated skill: **Credential ID JppY728CcCvHh69Yj**
+- 2018-06-04: Achieved/Updated skill: **AI System Architecture**
+- 2018-06-04: Achieved/Updated skill: **Claude Code**
+- 2018-06-04: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2018-06-04: Achieved/Updated skill: **Anthropic**
+- 2018-06-04: Achieved/Updated skill: **JavaScript, Bootstrap, and Tailwind CSS**
+- 2018-06-04: Achieved/Updated skill: **The Islamia University of Bahawalpur**
+- 2018-06-04: Achieved/Updated skill: **Lodhran, Punjab, Pakistan**
+- 2018-06-04: Achieved/Updated skill: **Lead IQ**
+- 2018-06-04: Achieved/Updated skill: **Why clients choose to work with me**
+- 2018-06-04: Achieved/Updated skill: **HubSpot Academy – Integrating With HubSpot I: Foundations**
+- 2018-06-04: Achieved/Updated skill: **Configure Code Scanning**
+- 2018-06-04: Achieved/Updated skill: **Page 2 of 4**
+- 2018-06-04: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2018-06-04: Achieved/Updated skill: **used in live production**
+- 2018-06-04: Achieved/Updated skill: **Open to**
+- 2018-06-04: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2018-06-04: Achieved/Updated skill: **HubSpot Academy**
+- 2018-06-04: Achieved/Updated skill: **systems**
+- 2018-06-04: Achieved/Updated skill: **Page 1 of 4**
+- 2018-06-04: Achieved/Updated skill: **Anthropic – Claude Platform 101**
+- 2018-06-04: Achieved/Updated skill: **May 2023 - October 2025 (2 years 6 months)**
+- 2018-06-04: Achieved/Updated skill: **Frontend & WordPress Developer**
+- 2018-06-04: Achieved/Updated skill: **Skills: SPREADSHEET SKILLS, Software Development, +4 skills**
+- 2018-06-04: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2018-06-04: Achieved/Updated skill: **Issued Jul 2023**
+- 2018-06-04: Achieved/Updated skill: **Agents and Workflows**
+- 2018-06-04: Achieved/Updated skill: **Python Essentials 1 – Cisco Networking Academy**
+- 2018-06-04: Achieved/Updated skill: **GitHub Projects**
+- 2018-06-04: Achieved/Updated skill: **December 2018 - March 2022 (3 years 4 months)**
+- 2018-06-04: Achieved/Updated skill: **Certificate of completion: Claude Platform 101**
+- 2018-06-04: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2018-06-04: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2018-06-04: Achieved/Updated skill: **responsive web pages**
+- 2018-06-04: Achieved/Updated skill: **Agents and Workflows**
+- 2018-06-04: Achieved/Updated skill: **Tailwind CSS and Bootstrap.**
+- 2018-06-04: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2018-06-04: Achieved/Updated skill: **Credential ID ntrRdYQmexMkBx4aX**
+- 2018-06-04: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Code in Action**
+- 2018-06-04: Achieved/Updated skill: **Anthropic – Claude Platform 101**
+- 2018-06-10: Achieved/Updated skill: **Thumbnail for Anthropic – Claude Platform 101**
+- 2018-06-10: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2018-06-10: Achieved/Updated skill: **and Vue.js**
+- 2018-06-10: Achieved/Updated skill: **Islamabad, Islāmābād, Pakistan**
+- 2018-06-10: Achieved/Updated skill: **Credential ID m9FzmzSsm9rkyEaaG**
+- 2018-06-10: Achieved/Updated skill: **Model Context Protocol: Advanced Topics**
+- 2018-06-10: Achieved/Updated skill: **OpenAI logo**
+- 2018-06-10: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2018-06-10: Achieved/Updated skill: **Credential ID K2wdS4Tyzx69PWu6w**
+- 2018-06-10: Achieved/Updated skill: **Developer Use Cases for Copilot**
+- 2018-06-10: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2018-06-10: Achieved/Updated skill: **Describe Cloud Compute**
+- 2018-06-10: Achieved/Updated skill: **Claude: Introduction to agent skills**
+- 2018-06-10: Achieved/Updated skill: **Skills: Java, REST APIs, +3 skills**
+- 2018-06-10: Achieved/Updated skill: **Skills: Model Context Protocol (MCP), AI Integration**
+- 2018-06-10: Achieved/Updated skill: **IBM logo**
+- 2018-06-10: Achieved/Updated skill: **JPMorganChase - Software Engineering Certificate**
+- 2018-06-10: Achieved/Updated skill: **Deloitte Australia - Technology  Job Simulation**
+- 2018-06-10: Achieved/Updated skill: **responsive web pages**
+- 2018-06-10: Achieved/Updated skill: **Python Essentials 1 – Cisco Networking Academy**
+- 2018-06-10: Achieved/Updated skill: **Frontend Development**
+- 2018-06-10: Achieved/Updated skill: **Credential ID n2cnaqdqg7u3**
+- 2018-06-10: Achieved/Updated skill: **GitHub Projects**
+- 2018-06-10: Achieved/Updated skill: **Azure Networking Services**
+- 2018-06-10: Achieved/Updated skill: **hiring needs. I typically respond within 24 hours.**
+- 2018-06-10: Achieved/Updated skill: **Developer Use Cases for Copilot**
+- 2018-06-10: Achieved/Updated skill: **Azure Networking Services**
+- 2018-06-10: Achieved/Updated skill: **Copilot for Python**
+- 2018-06-10: Achieved/Updated skill: **responsive web pages**
+- 2018-06-10: Achieved/Updated skill: **Skills: Claude Code, Software Development, +7 skills**
+- 2018-06-10: Achieved/Updated skill: **and follow-ups**
+- 2018-06-10: Achieved/Updated skill: **AWS Cloud Practitioner Essentials**
+- 2018-06-10: Achieved/Updated skill: **responsive web pages**
+- 2018-06-10: Achieved/Updated skill: **landing pages**
+- 2018-06-10: Achieved/Updated skill: **Thumbnail for OpenAI – Applied AI Foundations**
+- 2018-06-10: Achieved/Updated skill: **Introduction to GitHub**
+- 2018-06-10: Achieved/Updated skill: **GitHub Administration**
+- 2018-06-10: Achieved/Updated skill: **Long-term partnerships with startups and SaaS teams**
+- 2018-06-17: Achieved/Updated skill: **03037582788 (Mobile)**
+- 2018-06-17: Achieved/Updated skill: **Thumbnail for OpenAI – Applied AI Foundations**
+- 2018-06-17: Achieved/Updated skill: **Describe Cloud Service Types**
+- 2018-06-17: Achieved/Updated skill: **Forage logo**
+- 2018-06-17: Achieved/Updated skill: **Skyscanner Software Engineering**
+- 2018-06-17: Achieved/Updated skill: **Describe Benefits of Cloud Services**
+- 2018-06-17: Achieved/Updated skill: **March 2022 - April 2023 (1 year 2 months)**
+- 2018-06-17: Achieved/Updated skill: **Credential ID m9FzmzSsm9rkyEaaG**
+- 2018-06-17: Achieved/Updated skill: **Copilot for JavaScript**
+- 2018-06-17: Achieved/Updated skill: **Amazon Web Services (AWS) logo**
+- 2018-06-17: Achieved/Updated skill: **JavaScript, Bootstrap, and Tailwind CSS**
+- 2018-06-17: Achieved/Updated skill: **GitHub Copilot Code Agent**
+- 2018-06-17: Achieved/Updated skill: **AI Fundamentals: Foundations for Understanding AI**
+- 2018-06-17: Achieved/Updated skill: **Anthropic**
+- 2018-06-17: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2018-06-17: Achieved/Updated skill: **Thumbnail for Advanced WordPress Developer**
+- 2018-06-17: Achieved/Updated skill: **Deloitte Data Analytics**
+- 2018-06-17: Achieved/Updated skill: **Describe Cost Management in Azure**
+- 2018-06-17: Achieved/Updated skill: **Skills: Model Context Protocol (MCP), AI Integration**
+- 2018-06-17: Achieved/Updated skill: **WooCommerce**
+- 2018-06-17: Achieved/Updated skill: **Frontend Development**
+- 2018-06-17: Achieved/Updated skill: **Develop Code Features with Copilot**
+- 2018-06-17: Achieved/Updated skill: **Thumbnail for Deloitte Data Analytics**
+- 2018-06-17: Achieved/Updated skill: **practices**
+- 2018-06-17: Achieved/Updated skill: **Anthropic – Model Context Protocol: Advanced Topics**
+- 2018-06-17: Achieved/Updated skill: **Skills: Generative AI,  AI Ethics, +5 skills**
+- 2018-06-17: Achieved/Updated skill: **Azure Identity, Access & Security**
+- 2018-06-17: Achieved/Updated skill: **Credential ID o2ncfb7b9bvv**
+- 2018-06-17: Achieved/Updated skill: **Anthropic**
+- 2018-07-02: Achieved/Updated skill: **Open to**
+- 2018-07-02: Achieved/Updated skill: **Job Simulation**
+- 2018-07-02: Achieved/Updated skill: **OpenAI – Agents and Workflows**
+- 2018-07-02: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2018-07-02: Achieved/Updated skill: **consistently delivers 30-40% faster load times.**
+- 2018-07-02: Achieved/Updated skill: **Skills: Agentic AI Development, Generative AI, +5 skills**
+- 2018-07-02: Achieved/Updated skill: **Maintain a Secure Repository**
+- 2018-07-02: Achieved/Updated skill: **PHP and MySQL backend customization, database optimization,**
+- 2018-07-02: Achieved/Updated skill: **Serving clients in the US, Canada, Europe, and worldwide.**
+- 2018-07-02: Achieved/Updated skill: **Azure Networking Services**
+- 2018-07-02: Achieved/Updated skill: **JavaScript, Bootstrap, and Tailwind CSS**
+- 2018-07-02: Achieved/Updated skill: **Get Started with GitHub Copilot**
+- 2018-07-02: Achieved/Updated skill: **GitHub Products**
+- 2018-07-02: Achieved/Updated skill: **ZikSoul Technologies**
+- 2018-07-02: Achieved/Updated skill: **hiring needs. I typically respond within 24 hours.**
+- 2018-07-02: Achieved/Updated skill: **AI System Architecture**
+- 2018-07-02: Achieved/Updated skill: **Responsible AI with GitHub Copilot**
+- 2018-07-02: Achieved/Updated skill: **Manage Pull Requests**
+- 2018-07-02: Achieved/Updated skill: **GitHub Copilot Across Environments**
+- 2018-07-02: Achieved/Updated skill: **Frontend Developer**
+- 2018-07-02: Achieved/Updated skill: **WordPress Development**
+- 2018-07-02: Achieved/Updated skill: **WordPress Developer**
+- 2018-07-02: Achieved/Updated skill: **Configure Code Scanning**
+- 2018-07-02: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2018-07-02: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2018-07-02: Achieved/Updated skill: **and follow-ups**
+- 2018-07-02: Achieved/Updated skill: **Thumbnail for Anthropic – Introduction to Agent Skills**
+- 2018-07-02: Achieved/Updated skill: **used in live production**
+- 2018-07-02: Achieved/Updated skill: **Thumbnail for OpenAI – Agents and Workflows**
+- 2018-07-02: Achieved/Updated skill: **Master's degree, Computer Engineering · (2015 - 2019)**
+- 2018-07-02: Achieved/Updated skill: **Skills: HubSpot API, HubSpot, +1 skill**
+- 2018-07-02: Achieved/Updated skill: **AI System Architecture**
+- 2018-07-02: Achieved/Updated skill: **Credential ID m9FzmzSsm9rkyEaaG**
+- 2018-07-02: Achieved/Updated skill: **Azure Architecture Components**
+- 2018-07-02: Achieved/Updated skill: **GitHub Copilot for Business**
+- 2018-07-02: Achieved/Updated skill: **Languages**
+- 2018-07-02: Achieved/Updated skill: **IBM SkillsBuild – Make Agentic AI Work for You**
+- 2018-07-02: Achieved/Updated skill: **WooCommerce**
+- 2018-07-02: Achieved/Updated skill: **Lodhran Punjab Pakistan**
+- 2018-07-02: Achieved/Updated skill: **Claude Code in Action**
+- 2018-07-02: Achieved/Updated skill: **Azure Networking Services**
+- 2018-07-02: Achieved/Updated skill: **Skills: WordPress, WordPress Design, +6 skills**
+- 2018-07-02: Achieved/Updated skill: **The Islamia University of Bahawalpur**
+- 2018-07-02: Achieved/Updated skill: **Freelance and agency collaborations**
+- 2018-07-06: Achieved/Updated skill: **Python Essentials 1 – Cisco Networking Academy**
+- 2018-07-06: Achieved/Updated skill: **Credential ID wq9oehfkcwvv**
+- 2018-07-06: Achieved/Updated skill: **Long-term partnerships with startups and SaaS teams**
+- 2018-07-06: Achieved/Updated skill: **Credential ID t3ss8jhmyyog**
+- 2018-07-06: Achieved/Updated skill: **Anthropic logo**
+- 2018-07-06: Achieved/Updated skill: **Thumbnail for Deloitte Technology**
+- 2018-07-06: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2018-07-06: Achieved/Updated skill: **Skills: Agentic AI Development, Generative AI, +5 skills**
+- 2018-07-06: Achieved/Updated skill: **OpenAI – Applied AI Foundations**
+- 2018-07-06: Achieved/Updated skill: **WordPress Developer**
+- 2018-07-06: Achieved/Updated skill: **Introduction to GitHub Copilot**
+- 2018-07-06: Achieved/Updated skill: **Azure Monitoring Tools**
+- 2018-07-06: Achieved/Updated skill: **Forage logo**
+- 2018-07-06: Achieved/Updated skill: **HubSpot Digital Marketing Certification**
+- 2018-07-06: Achieved/Updated skill: **Anthropic**
+- 2018-07-06: Achieved/Updated skill: **Credential ID g9hb0055**
+- 2018-07-06: Achieved/Updated skill: **GoHighLevel automation and funnel projects**
+- 2018-07-06: Achieved/Updated skill: **Copilot Spaces**
+- 2018-07-06: Achieved/Updated skill: **Agents and Workflows**
+- 2018-07-06: Achieved/Updated skill: **Issued Jul 2026**
+- 2018-07-06: Achieved/Updated skill: **Claude Code in Action**
+- 2018-07-06: Achieved/Updated skill: **Make Agentic AI Work for You**
+- 2018-07-06: Achieved/Updated skill: **JavaScript, Bootstrap, and Tailwind CSS**
+- 2018-07-06: Achieved/Updated skill: **Forage logo**
+- 2018-07-06: Achieved/Updated skill: **Skills: Computer Networking, Data Analysis, +6 skills**
+- 2018-07-06: Achieved/Updated skill: **Deloitte Australia - Cyber Job Simulation**
+- 2018-07-06: Achieved/Updated skill: **Migrate Repository to GitHub**
+- 2018-07-06: Achieved/Updated skill: **I develop custom WordPress themes, plugins, and WooCommerce**
+- 2018-07-06: Achieved/Updated skill: **GoHighLevel automation and funnel projects**
