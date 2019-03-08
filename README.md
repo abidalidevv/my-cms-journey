@@ -8972,3 +8972,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-02-06] Acquired: Introduction to GitHub: GitHub Repositories, Collaboration -->
 
 <!-- [2019-02-06] Acquired: Describe Benefits of Cloud Services: Cloud Computing Basics, Cloud Benefits -->
+
+<!-- [2019-03-08] Acquired: GitHub Codespaces: Cloud Development Environment -->
