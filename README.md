@@ -8982,3 +8982,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-04-17] Acquired: Develop Code Features with Copilot: AI Code Generation -->
 
 <!-- [2019-04-29] Acquired: GitHub Copilot Enterprise: Enterprise Copilot Features -->
+
+<!-- [2019-04-29] Acquired: Introduction to Git: Git Basics, Version Control -->
