@@ -8984,3 +8984,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-04-29] Acquired: GitHub Copilot Enterprise: Enterprise Copilot Features -->
 
 <!-- [2019-04-29] Acquired: Introduction to Git: Git Basics, Version Control -->
+
+<!-- [2019-04-30] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
