@@ -8986,3 +8986,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-04-29] Acquired: Introduction to Git: Git Basics, Version Control -->
 
 <!-- [2019-04-30] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
+
+<!-- [2019-04-30] Acquired: Describe Cloud Compute: Compute Services, Virtual Machines, Containers -->
