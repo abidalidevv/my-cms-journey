@@ -8996,3 +8996,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-05-02] Acquired: GitHub Codespaces: Cloud Development Environment -->
 
 <!-- [2019-05-12] Acquired: Implement Code Improvements with Copilot: Refactoring, Optimization -->
+
+<!-- [2019-05-12] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
