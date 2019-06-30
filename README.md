@@ -9044,3 +9044,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-06-29] Acquired: Maintain a Secure Repository: Repository Security, Best Practices -->
 
 <!-- [2019-06-30] Acquired: Copilot Spaces: AI Workspace -->
+
+<!-- [2019-06-30] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
