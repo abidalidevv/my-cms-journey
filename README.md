@@ -9046,3 +9046,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-06-30] Acquired: Copilot Spaces: AI Workspace -->
 
 <!-- [2019-06-30] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
+
+<!-- [2019-07-07] Acquired: Manage Pull Requests: Code Review, Collaboration -->
