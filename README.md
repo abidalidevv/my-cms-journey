@@ -9076,3 +9076,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2019-08-18] Acquired: GitHub Administration: GitHub Administration -->
 
 <!-- [2019-08-18] Acquired: Describe Benefits of Cloud Services: Cloud Computing Basics, Cloud Benefits -->
+
+<!-- [2019-09-10] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
