@@ -9112,3 +9112,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-03-18] Acquired: Azure Monitoring Tools: Azure Monitor, Log Analytics -->
 
 <!-- [2020-03-25] Acquired: Maintain a Secure Repository: Repository Security, Best Practices -->
+
+<!-- [2020-03-25] Acquired: Describe Benefits of Cloud Services: Cloud Computing Basics, Cloud Benefits -->
