@@ -9116,3 +9116,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-03-25] Acquired: Describe Benefits of Cloud Services: Cloud Computing Basics, Cloud Benefits -->
 
 <!-- [2020-03-25] Acquired: Advanced GitHub Copilot: Advanced AI Coding -->
+
+<!-- [2020-04-17] Acquired: Introduction to GitHub Copilot: AI Coding Assistant -->
