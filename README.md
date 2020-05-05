@@ -9124,3 +9124,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-04-20] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
 
 <!-- [2020-04-20] Acquired: Developer Use Cases for Copilot: Practical AI Coding -->
+
+<!-- [2020-05-05] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
