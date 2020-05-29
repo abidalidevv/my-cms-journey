@@ -9154,3 +9154,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-05-29] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
 
 <!-- [2020-05-29] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
+
+<!-- [2020-05-29] Acquired: Azure Governance & Compliance: Governance, Compliance, Policies -->
