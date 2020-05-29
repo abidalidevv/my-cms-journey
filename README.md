@@ -9152,3 +9152,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-05-27] Acquired: Generate Documentation with Copilot: AI Documentation -->
 
 <!-- [2020-05-29] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
+
+<!-- [2020-05-29] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
