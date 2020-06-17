@@ -9170,3 +9170,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-06-15] Acquired: Introduction to GitHub Copilot: AI Coding Assistant -->
 
 <!-- [2020-06-17] Acquired: Introduction to GitHub Copilot: AI Coding Assistant -->
+
+<!-- [2020-06-17] Acquired: Copilot for JavaScript: JavaScript + AI -->
