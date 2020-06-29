@@ -9178,3 +9178,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-06-24] Acquired: Copilot Spaces: AI Workspace -->
 
 <!-- [2020-06-24] Acquired: Copilot for JavaScript: JavaScript + AI -->
+
+<!-- [2020-06-29] Acquired: Describe Cloud Service Types: IaaS, PaaS, SaaS -->
