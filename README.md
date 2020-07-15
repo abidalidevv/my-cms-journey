@@ -9194,3 +9194,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-07-14] Acquired: GitHub Copilot Management & Customization: Enterprise Copilot -->
 
 <!-- [2020-07-15] Acquired: Developer Use Cases for Copilot: Practical AI Coding -->
+
+<!-- [2020-07-15] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
