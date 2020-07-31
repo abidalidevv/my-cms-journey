@@ -9206,3 +9206,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-07-31] Acquired: Introduction to Git: Git Basics, Version Control -->
 
 <!-- [2020-07-31] Acquired: Migrate Repository to GitHub: Repository Migration -->
+
+<!-- [2020-07-31] Acquired: Describe Cloud Service Types: IaaS, PaaS, SaaS -->
