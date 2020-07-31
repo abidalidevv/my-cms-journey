@@ -9202,3 +9202,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-07-20] Acquired: GitHub Copilot Enterprise: Enterprise Copilot Features -->
 
 <!-- [2020-07-20] Acquired: Introduction to GitHub: GitHub Repositories, Collaboration -->
+
+<!-- [2020-07-31] Acquired: Introduction to Git: Git Basics, Version Control -->
