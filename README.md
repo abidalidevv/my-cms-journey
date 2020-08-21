@@ -9214,3 +9214,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-08-07] Acquired: Migrate Repository to GitHub: Repository Migration -->
 
 <!-- [2020-08-07] Acquired: GitHub Codespaces: Cloud Development Environment -->
+
+<!-- [2020-08-21] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
