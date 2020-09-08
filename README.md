@@ -9228,3 +9228,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-09-02] Acquired: Describe Cloud Service Types: IaaS, PaaS, SaaS -->
 
 <!-- [2020-09-08] Acquired: Describe Benefits of Cloud Services: Cloud Computing Basics, Cloud Benefits -->
+
+<!-- [2020-09-08] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
