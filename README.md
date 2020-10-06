@@ -9236,3 +9236,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-09-25] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
 
 <!-- [2020-10-06] Acquired: Copilot for Python: Python + AI -->
+
+<!-- [2020-10-06] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
