@@ -9252,3 +9252,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-10-09] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
 
 <!-- [2020-10-12] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
+
+<!-- [2020-10-12] Acquired: Azure Monitoring Tools: Azure Monitor, Log Analytics -->
