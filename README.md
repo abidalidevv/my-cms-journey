@@ -9250,3 +9250,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-10-09] Acquired: Develop Unit Tests with Copilot: AI Testing -->
 
 <!-- [2020-10-09] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
+
+<!-- [2020-10-12] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
