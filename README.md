@@ -9258,3 +9258,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-10-12] Acquired: Configure Code Scanning: CodeQL, Security Scanning -->
 
 <!-- [2020-10-21] Acquired: GitHub Codespaces: Cloud Development Environment -->
+
+<!-- [2020-10-21] Acquired: Describe Cloud Service Types: IaaS, PaaS, SaaS -->
