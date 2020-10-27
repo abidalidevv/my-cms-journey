@@ -9264,3 +9264,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-10-21] Acquired: GitHub Administration: GitHub Administration -->
 
 <!-- [2020-10-27] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
+
+<!-- [2020-10-27] Acquired: Introduction to Git: Git Basics, Version Control -->
