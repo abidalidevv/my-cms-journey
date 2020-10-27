@@ -9262,3 +9262,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-10-21] Acquired: Describe Cloud Service Types: IaaS, PaaS, SaaS -->
 
 <!-- [2020-10-21] Acquired: GitHub Administration: GitHub Administration -->
+
+<!-- [2020-10-27] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
