@@ -9270,3 +9270,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-10-27] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
 
 <!-- [2020-11-09] Acquired: Implement Code Improvements with Copilot: Refactoring, Optimization -->
+
+<!-- [2020-11-09] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
