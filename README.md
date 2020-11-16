@@ -9272,3 +9272,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-11-09] Acquired: Implement Code Improvements with Copilot: Refactoring, Optimization -->
 
 <!-- [2020-11-09] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
+
+<!-- [2020-11-16] Acquired: Azure Governance & Compliance: Governance, Compliance, Policies -->
