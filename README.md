@@ -9292,3 +9292,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2020-11-19] Acquired: Develop Code Features with Copilot: AI Code Generation -->
 
 <!-- [2020-12-16] Acquired: GitHub Copilot Code Agent: Autonomous Coding -->
+
+<!-- [2021-02-02] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
