@@ -9304,3 +9304,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-02-04] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
 
 <!-- [2021-02-08] Acquired: Introduction to Vibe Coding: AI-Assisted Development -->
+
+<!-- [2021-02-08] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
