@@ -9316,3 +9316,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-03-11] Acquired: Introduction to GitHub: GitHub Repositories, Collaboration -->
 
 <!-- [2021-03-11] Acquired: Describe Cost Management in Azure: Azure Pricing, Cost Optimization -->
+
+<!-- [2021-03-11] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
