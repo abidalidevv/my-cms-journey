@@ -9336,3 +9336,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-04-30] Acquired: GitHub Copilot for Business: Enterprise AI -->
 
 <!-- [2021-04-30] Acquired: Introduction to Vibe Coding: AI-Assisted Development -->
+
+<!-- [2021-04-30] Acquired: Azure Monitoring Tools: Azure Monitor, Log Analytics -->
