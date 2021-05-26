@@ -9352,3 +9352,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-05-24] Acquired: Describe Cloud Service Types: IaaS, PaaS, SaaS -->
 
 <!-- [2021-05-26] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
+
+<!-- [2021-05-26] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
