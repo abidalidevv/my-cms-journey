@@ -9376,3 +9376,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-07-19] Acquired: Configure Code Scanning: CodeQL, Security Scanning -->
 
 <!-- [2021-07-19] Acquired: Describe Cost Management in Azure: Azure Pricing, Cost Optimization -->
+
+<!-- [2021-07-26] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
