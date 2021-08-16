@@ -9384,3 +9384,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-07-28] Acquired: GitHub Products: GitHub Ecosystem -->
 
 <!-- [2021-07-28] Acquired: GitHub Copilot Enterprise: Enterprise Copilot Features -->
+
+<!-- [2021-08-16] Acquired: Introduction to Git: Git Basics, Version Control -->
