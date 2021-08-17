@@ -9394,3 +9394,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-08-17] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
 
 <!-- [2021-08-17] Acquired: Copilot Spaces: AI Workspace -->
+
+<!-- [2021-08-17] Acquired: GitHub Projects: Project Management -->
