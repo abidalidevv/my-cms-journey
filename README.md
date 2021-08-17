@@ -9390,3 +9390,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-08-16] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
 
 <!-- [2021-08-16] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
+
+<!-- [2021-08-17] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
