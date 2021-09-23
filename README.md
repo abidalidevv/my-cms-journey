@@ -9424,3 +9424,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-09-23] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
 
 <!-- [2021-09-23] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
+
+<!-- [2021-09-23] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
