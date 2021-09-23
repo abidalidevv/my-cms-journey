@@ -9420,3 +9420,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-09-21] Acquired: GitHub Administration: GitHub Administration -->
 
 <!-- [2021-09-21] Acquired: GitHub Administration: GitHub Administration -->
+
+<!-- [2021-09-23] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
