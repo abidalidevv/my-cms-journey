@@ -9440,3 +9440,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-10-25] Acquired: GitHub Codespaces: Cloud Development Environment -->
 
 <!-- [2021-10-25] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
+
+<!-- [2021-10-26] Acquired: Describe Cost Management in Azure: Azure Pricing, Cost Optimization -->
