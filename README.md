@@ -9444,3 +9444,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-10-26] Acquired: Describe Cost Management in Azure: Azure Pricing, Cost Optimization -->
 
 <!-- [2021-10-26] Acquired: Describe Benefits of Cloud Services: Cloud Computing Basics, Cloud Benefits -->
+
+<!-- [2021-11-01] Acquired: Azure Governance & Compliance: Governance, Compliance, Policies -->
