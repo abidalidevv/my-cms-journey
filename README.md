@@ -9464,3 +9464,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2021-11-16] Acquired: GitHub Copilot Management & Customization: Enterprise Copilot -->
 
 <!-- [2021-11-16] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
+
+<!-- [2021-11-20] Acquired: Introduction to GitHub Copilot: AI Coding Assistant -->
