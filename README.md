@@ -9506,3 +9506,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-04-24] Acquired: Develop Unit Tests with Copilot: AI Testing -->
 
 <!-- [2022-04-25] Acquired: GitHub Copilot Enterprise: Enterprise Copilot Features -->
+
+<!-- [2022-04-25] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
