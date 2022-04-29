@@ -9512,3 +9512,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-04-28] Acquired: Azure Identity, Access & Security: Microsoft Entra ID, IAM, Security -->
 
 <!-- [2022-04-28] Acquired: Copilot for Python: Python + AI -->
+
+<!-- [2022-04-29] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
