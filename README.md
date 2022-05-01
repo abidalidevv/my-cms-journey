@@ -9522,3 +9522,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-05-01] Acquired: Migrate Repository to GitHub: Repository Migration -->
 
 <!-- [2022-05-01] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
+
+<!-- [2022-05-01] Acquired: Introduction to Git: Git Basics, Version Control -->
