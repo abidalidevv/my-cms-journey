@@ -9534,3 +9534,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-05-15] Acquired: Describe Cloud Compute: Compute Services, Virtual Machines, Containers -->
 
 <!-- [2022-05-15] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
+
+<!-- [2022-05-21] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
