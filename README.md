@@ -9538,3 +9538,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-05-21] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
 
 <!-- [2022-05-21] Acquired: Azure Governance & Compliance: Governance, Compliance, Policies -->
+
+<!-- [2022-05-28] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
