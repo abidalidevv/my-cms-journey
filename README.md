@@ -9544,3 +9544,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-05-28] Acquired: Describe Cost Management in Azure: Azure Pricing, Cost Optimization -->
 
 <!-- [2022-06-07] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
+
+<!-- [2022-06-07] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
