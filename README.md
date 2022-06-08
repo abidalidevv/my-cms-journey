@@ -9548,3 +9548,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-06-07] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
 
 <!-- [2022-06-07] Acquired: GitHub Projects: Project Management -->
+
+<!-- [2022-06-08] Acquired: Configure Code Scanning: CodeQL, Security Scanning -->
