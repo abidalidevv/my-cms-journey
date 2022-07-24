@@ -9608,3 +9608,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-07-24] Acquired: Generate Documentation with Copilot: AI Documentation -->
 
 <!-- [2022-07-24] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
+
+<!-- [2022-07-24] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
