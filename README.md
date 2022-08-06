@@ -9624,3 +9624,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2022-08-06] Acquired: Introduction to Vibe Coding: AI-Assisted Development -->
 
 <!-- [2022-08-06] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
+
+<!-- [2022-08-06] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
