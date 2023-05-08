@@ -9696,3 +9696,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2023-04-28] Acquired: MCP Server: Model Context Protocol -->
 
 <!-- [2023-04-28] Acquired: Introduction to Vibe Coding: AI-Assisted Development -->
+
+<!-- [2023-05-08] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
