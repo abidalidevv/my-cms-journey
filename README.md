@@ -9700,3 +9700,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2023-05-08] Acquired: Azure Compute & Networking Services: VMs, Containers, Networking -->
 
 <!-- [2023-05-08] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
+
+<!-- [2023-05-08] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
