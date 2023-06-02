@@ -9714,3 +9714,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2023-05-26] Acquired: Copilot for JavaScript: JavaScript + AI -->
 
 <!-- [2023-06-02] Acquired: GitHub Copilot Agent Mode: AI Agents -->
+
+<!-- [2023-06-02] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
