@@ -9722,3 +9722,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2023-06-09] Acquired: Describe Cost Management in Azure: Azure Pricing, Cost Optimization -->
 
 <!-- [2023-06-09] Acquired: Copilot Spaces: AI Workspace -->
+
+<!-- [2023-06-09] Acquired: Introduction to Git: Git Basics, Version Control -->
