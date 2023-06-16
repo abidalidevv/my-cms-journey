@@ -9724,3 +9724,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2023-06-09] Acquired: Copilot Spaces: AI Workspace -->
 
 <!-- [2023-06-09] Acquired: Introduction to Git: Git Basics, Version Control -->
+
+<!-- [2023-06-16] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
