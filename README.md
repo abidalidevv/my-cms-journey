@@ -9758,3 +9758,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2023-07-20] Acquired: Describe Cloud Service Types: IaaS, PaaS, SaaS -->
 
 <!-- [2023-07-20] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
+
+<!-- [2023-07-25] Acquired: Introduction to GitHub: GitHub Repositories, Collaboration -->
