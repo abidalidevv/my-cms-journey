@@ -9760,3 +9760,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2023-07-20] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
 
 <!-- [2023-07-25] Acquired: Introduction to GitHub: GitHub Repositories, Collaboration -->
+
+<!-- [2023-07-25] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
