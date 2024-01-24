@@ -9812,3 +9812,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-01-23] Acquired: GitHub Codespaces: Cloud Development Environment -->
 
 <!-- [2024-01-23] Acquired: Introduction to Git: Git Basics, Version Control -->
+
+<!-- [2024-01-24] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
