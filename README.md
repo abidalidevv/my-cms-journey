@@ -9832,3 +9832,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-02-20] Acquired: Azure Governance & Compliance: Governance, Compliance, Policies -->
 
 <!-- [2024-02-20] Acquired: GitHub Copilot Agent Mode: AI Agents -->
+
+<!-- [2024-02-21] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
