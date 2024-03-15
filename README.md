@@ -9858,3 +9858,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-03-11] Acquired: Develop Code Features with Copilot: AI Code Generation -->
 
 <!-- [2024-03-15] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
+
+<!-- [2024-03-15] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
