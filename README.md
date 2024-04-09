@@ -9870,3 +9870,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-04-08] Acquired: Copilot for Python: Python + AI -->
 
 <!-- [2024-04-08] Acquired: Copilot for JavaScript: JavaScript + AI -->
+
+<!-- [2024-04-09] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
