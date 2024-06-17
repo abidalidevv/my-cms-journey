@@ -9900,3 +9900,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-06-04] Acquired: Manage Pull Requests: Code Review, Collaboration -->
 
 <!-- [2024-06-17] Acquired: Introduction to Vibe Coding: AI-Assisted Development -->
+
+<!-- [2024-06-17] Acquired: Introduction to GitHub: GitHub Repositories, Collaboration -->
