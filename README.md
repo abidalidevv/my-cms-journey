@@ -9916,3 +9916,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-07-01] Acquired: Maintain a Secure Repository: Repository Security, Best Practices -->
 
 <!-- [2024-07-01] Acquired: Introduction to GitHub: GitHub Repositories, Collaboration -->
+
+<!-- [2024-07-03] Acquired: Azure Identity, Access & Security: Microsoft Entra ID, IAM, Security -->
