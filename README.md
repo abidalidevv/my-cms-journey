@@ -9948,3 +9948,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-08-28] Acquired: Introduction to GitHub Copilot: AI Coding Assistant -->
 
 <!-- [2024-08-28] Acquired: Azure Identity, Access & Security: Microsoft Entra ID, IAM, Security -->
+
+<!-- [2024-08-28] Acquired: Azure Storage Services: Blob Storage, Files, Disks -->
