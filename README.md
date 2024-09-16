@@ -9960,3 +9960,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2024-09-04] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
 
 <!-- [2024-09-04] Acquired: Describe Cloud Compute: Compute Services, Virtual Machines, Containers -->
+
+<!-- [2024-09-16] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
