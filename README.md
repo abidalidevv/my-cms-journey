@@ -10012,3 +10012,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2025-01-10] Acquired: Prompt Engineering with GitHub Copilot: Prompt Engineering -->
 
 <!-- [2025-01-10] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
+
+<!-- [2025-01-12] Acquired: Azure Governance & Compliance: Governance, Compliance, Policies -->
