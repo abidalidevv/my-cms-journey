@@ -10042,3 +10042,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2025-02-21] Acquired: Describe Benefits of Cloud Services: Cloud Computing Basics, Cloud Benefits -->
 
 <!-- [2025-02-26] Acquired: Responsible AI with GitHub Copilot: Responsible AI -->
+
+<!-- [2025-02-26] Acquired: Azure Architecture Components: Regions, Availability Zones, Resources -->
