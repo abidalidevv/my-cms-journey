@@ -10100,3 +10100,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2025-06-15] Acquired: Developer Use Cases for Copilot: Practical AI Coding -->
 
 <!-- [2025-06-25] Acquired: Generate Documentation with Copilot: AI Documentation -->
+
+<!-- [2025-06-25] Acquired: Manage & Deploy Azure Resources: Azure Portal, ARM, Resource Management -->
