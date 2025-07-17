@@ -10120,3 +10120,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2025-07-16] Acquired: Azure Networking Services: VNet, VPN, DNS, Load Balancer -->
 
 <!-- [2025-07-17] Acquired: Copilot Spaces: AI Workspace -->
+
+<!-- [2025-07-17] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
