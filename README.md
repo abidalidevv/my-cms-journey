@@ -10122,3 +10122,5 @@ Throughout my career, I have evolved from basic template modification to enginee
 <!-- [2025-07-17] Acquired: Copilot Spaces: AI Workspace -->
 
 <!-- [2025-07-17] Acquired: Get Started with GitHub Copilot: Copilot Fundamentals -->
+
+<!-- [2025-07-17] Acquired: GitHub Copilot Across Environments: Multi-IDE Copilot -->
